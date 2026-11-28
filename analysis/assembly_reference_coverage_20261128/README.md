@@ -106,7 +106,7 @@ ACGT bases and every piece has one GAF record.
 
    The two kinds of reference gain in different places (C4). The pieces that are at least 20 % uncovered on
    GRCh38-only (4,566-8,437 pieces, 46-84 Mb per haplotype) are covered 46.2-56.4 % by GRCh38-only, 54.5-65.2 %
-   by v1.1 d9, 54.9-65.4 % by v2.1 d46 and 91.6-94.5 % by CHM13-only. On all other pieces (97.1-98.3 % of a
+   by v1.1 d9, 54.9-65.4 % by v2.1 d46 and 91.6-94.5 % by CHM13-only. On all other pieces (97.0-98.3 % of a
    haplotype) the order is GRCh38-only 99.55-99.59 %, CHM13-only 99.67-99.69 %, v1.1 d9 99.78-99.82 %, v2.1 d46
    99.78-99.82 %. Pieces identical to the reference over their full length (C3): CHM13-only 13.2-14.8 %, against
    8.9-9.8 % on GRCh38-only and 50.1-57.0 % on the graphs. CHM13-only leaves 10.2-14.8 Mb per haplotype uncovered,
