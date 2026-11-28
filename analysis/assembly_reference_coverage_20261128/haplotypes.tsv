@@ -1,0 +1,9 @@
+#name	fasta	contig_prefix	note
+HG008N_hap1	/scratch/jshen/data/HG008_GIAB/HG008N_curatedv6_250714_polished6.2_hap1.fasta.gz	-	HG008-N (normal) curated v6 polished 6.2, haplotype 1
+HG008N_hap2	/scratch/jshen/data/HG008_GIAB/HG008N_curatedv6_250714_polished6.2_hap2.fasta.gz	-	HG008-N (normal) curated v6 polished 6.2, haplotype 2
+COLO829BL_hap1	/scratch/qfu/COLO829BL_DSA/COLO829BL_diploid.fasta.gz	haplotype1-	COLO829BL (normal) verkko 2.1 diploid assembly, haplotype1 contigs
+COLO829BL_hap2	/scratch/qfu/COLO829BL_DSA/COLO829BL_diploid.fasta.gz	haplotype2-	COLO829BL (normal) verkko 2.1 diploid assembly, haplotype2 contigs
+HG008T_hap1	/scratch/jshen/data/HG008_GIAB/HG008T_v3.2.hap1.fasta.gz	-	HG008-T (tumor) assembly v3.2, haplotype 1
+HG008T_hap2	/scratch/jshen/data/HG008_GIAB/HG008T_v3.2.hap2.fasta.gz	-	HG008-T (tumor) assembly v3.2, haplotype 2
+COLO829T_hap1	/scratch/jshen/data/reviewer_experiments_20261013/E9c_offref_filter_validation/asm_targets/COLO829T_hifiasm_hap1.fa.gz	-	COLO829T (tumor) hifiasm 0.25.0 assembly of the Fiber-seq HiFi + ONT reads (qfu), hap1 primary contigs
+COLO829T_hap2	/scratch/jshen/data/reviewer_experiments_20261013/E9c_offref_filter_validation/asm_targets/COLO829T_hifiasm_hap2.fa.gz	-	COLO829T (tumor) hifiasm 0.25.0 assembly of the Fiber-seq HiFi + ONT reads (qfu), hap2 primary contigs
