@@ -1,0 +1,61 @@
+{
+ "HG008T": {
+  "vcf": "/scratch/jshen/data/HG008_GIAB/dipcall_HG008N_GRCh38/HG008N_GRCh38_dipcall.dip.vcf.gz",
+  "bed": "/scratch/jshen/data/HG008_GIAB/dipcall_HG008N_GRCh38/HG008N_GRCh38_dipcall.dip.bed",
+  "seed": 20261201,
+  "filter": 281832,
+  "indel_over_50bp": 24331,
+  "other_allele": 57020,
+  "outside_bed": 49068,
+  "off_chr1_22": 204070,
+  "scope_SNV": 3736471,
+  "sampled_SNV": 10000,
+  "scope_INDEL": 909612,
+  "sampled_INDEL": 10000,
+  "sampled_zygosity": {
+   "INDEL_het": 6722,
+   "INDEL_hom": 3278,
+   "SNV_het": 6107,
+   "SNV_hom": 3893
+  }
+ },
+ "COLO829T": {
+  "vcf": "/scratch/qfu/COLO829BL_DSA/dipcall_hg38/dipcall_hg38.dip.vcf.gz",
+  "bed": "/scratch/qfu/COLO829BL_DSA/dipcall_hg38/dipcall_hg38.dip.bed",
+  "seed": 20261201,
+  "filter": 268344,
+  "indel_over_50bp": 24614,
+  "other_allele": 58933,
+  "outside_bed": 57013,
+  "off_chr1_22": 181590,
+  "scope_SNV": 3729110,
+  "sampled_SNV": 10000,
+  "scope_INDEL": 920675,
+  "sampled_INDEL": 10000,
+  "sampled_zygosity": {
+   "INDEL_het": 6782,
+   "INDEL_hom": 3218,
+   "SNV_het": 6164,
+   "SNV_hom": 3836
+  }
+ },
+ "HCC1395T": {
+  "vcf": "/scratch/jshen/data/CASTLE/HCC1395/truth/HCC1395BL_germline_DeepVariant_hybrid_QUAL10.vcf.gz",
+  "bed": "/scratch/jshen/data/CASTLE/HCC1395/truth/HCC1395_germline_high-confidence-regions_QUAL10.bed",
+  "seed": 20261201,
+  "outside_bed": 911267,
+  "other_allele": 49187,
+  "indel_over_50bp": 9784,
+  "off_chr1_22": 131512,
+  "scope_SNV": 3134797,
+  "sampled_SNV": 10000,
+  "scope_INDEL": 722989,
+  "sampled_INDEL": 10000,
+  "sampled_zygosity": {
+   "INDEL_het": 6693,
+   "INDEL_hom": 3307,
+   "SNV_het": 6090,
+   "SNV_hom": 3910
+  }
+ }
+}

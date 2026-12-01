@@ -1,0 +1,6931 @@
+{
+ "runs": [
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "source": "m6indel",
+   "set": "COLO829T_Illumina_d46",
+   "platform": "Illumina",
+   "purity": "P100",
+   "rtype": "in-sample",
+   "model": "COLO829T_Illumina",
+   "graph": "d46",
+   "kind": "INDEL",
+   "sample": "COLO829T",
+   "unplaced_pass": 118,
+   "processed": 118,
+   "with_context": 118,
+   "categories": {
+    "population": 101,
+    "tumor_only": 3,
+    "germline": 13,
+    "unsupported": 1
+   },
+   "pop_ingraph": 3,
+   "pop_hprc": 101,
+   "multi_copy": 7,
+   "tumor_only_multi_copy": 0,
+   "eval_nobed": {
+    "tp": 17,
+    "fp": 48,
+    "unplaced_pass": 118,
+    "recall": 0.1298,
+    "placed_only": [
+     0.2615,
+     0.1735
+    ],
+    "all_unplaced_fp": [
+     0.0929,
+     0.1083
+    ],
+    "after_graph_pon": [
+     0.2073,
+     0.1596
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.2439,
+     0.1694
+    ],
+    "remaining_unplaced_after_graph_pon": 17.0,
+    "unplaced_share_of_pass": 0.6448,
+    "unplaced_share_after_graph_pon": 0.2073
+   },
+   "eval_bed": {
+    "tp": 17,
+    "fp": 48,
+    "unplaced_pass": 118.0,
+    "recall": 0.1298,
+    "placed_only": [
+     0.2615,
+     0.1735
+    ],
+    "all_unplaced_fp": [
+     0.0929,
+     0.1083
+    ],
+    "after_graph_pon": [
+     0.2073,
+     0.1596
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.2439,
+     0.1694
+    ],
+    "remaining_unplaced_after_graph_pon": 17.0,
+    "unplaced_share_of_pass": 0.6448,
+    "unplaced_share_after_graph_pon": 0.2073
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "source": "m6indel",
+   "set": "COLO829T_ONT_d46",
+   "platform": "ONT",
+   "purity": "P100",
+   "rtype": "in-sample",
+   "model": "COLO829T_ONT",
+   "graph": "d46",
+   "kind": "INDEL",
+   "sample": "COLO829T",
+   "unplaced_pass": 2,
+   "processed": 2,
+   "with_context": 2,
+   "categories": {
+    "population": 1,
+    "tumor_only": 1
+   },
+   "pop_ingraph": 0,
+   "pop_hprc": 1,
+   "multi_copy": 0,
+   "tumor_only_multi_copy": 0,
+   "eval_nobed": {
+    "tp": 11,
+    "fp": 45,
+    "unplaced_pass": 2,
+    "recall": 0.084,
+    "placed_only": [
+     0.1964,
+     0.1176
+    ],
+    "all_unplaced_fp": [
+     0.1897,
+     0.1164
+    ],
+    "after_graph_pon": [
+     0.193,
+     0.117
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.2105,
+     0.1201
+    ],
+    "remaining_unplaced_after_graph_pon": 1.0,
+    "unplaced_share_of_pass": 0.0345,
+    "unplaced_share_after_graph_pon": 0.0175
+   },
+   "eval_bed": {
+    "tp": 11,
+    "fp": 45,
+    "unplaced_pass": 2.0,
+    "recall": 0.084,
+    "placed_only": [
+     0.1964,
+     0.1176
+    ],
+    "all_unplaced_fp": [
+     0.1897,
+     0.1164
+    ],
+    "after_graph_pon": [
+     0.193,
+     0.117
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.2105,
+     0.1201
+    ],
+    "remaining_unplaced_after_graph_pon": 1.0,
+    "unplaced_share_of_pass": 0.0345,
+    "unplaced_share_after_graph_pon": 0.0175
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "source": "m6indel",
+   "set": "COLO829T_fiberseq_d46",
+   "platform": "fiberseq",
+   "purity": "P100",
+   "rtype": "in-sample",
+   "model": "COLO829T_fiberseq",
+   "graph": "d46",
+   "kind": "INDEL",
+   "sample": "COLO829T",
+   "unplaced_pass": 13,
+   "processed": 13,
+   "with_context": 13,
+   "categories": {
+    "population": 12,
+    "tumor_only": 1
+   },
+   "pop_ingraph": 8,
+   "pop_hprc": 12,
+   "multi_copy": 7,
+   "tumor_only_multi_copy": 0,
+   "eval_nobed": {
+    "tp": 14,
+    "fp": 26,
+    "unplaced_pass": 13,
+    "recall": 0.1069,
+    "placed_only": [
+     0.35,
+     0.1637
+    ],
+    "all_unplaced_fp": [
+     0.2642,
+     0.1522
+    ],
+    "after_graph_pon": [
+     0.3415,
+     0.1628
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.3659,
+     0.1654
+    ],
+    "remaining_unplaced_after_graph_pon": 1.0,
+    "unplaced_share_of_pass": 0.2453,
+    "unplaced_share_after_graph_pon": 0.0244
+   },
+   "eval_bed": {
+    "tp": 14,
+    "fp": 26,
+    "unplaced_pass": 13.0,
+    "recall": 0.1069,
+    "placed_only": [
+     0.35,
+     0.1637
+    ],
+    "all_unplaced_fp": [
+     0.2642,
+     0.1522
+    ],
+    "after_graph_pon": [
+     0.3415,
+     0.1628
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.3659,
+     0.1654
+    ],
+    "remaining_unplaced_after_graph_pon": 1.0,
+    "unplaced_share_of_pass": 0.2453,
+    "unplaced_share_after_graph_pon": 0.0244
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "source": "m6indel",
+   "set": "HCC1395T_Illumina_d46",
+   "platform": "Illumina",
+   "purity": "P100",
+   "rtype": "in-sample",
+   "model": "HCC1395T_Illumina",
+   "graph": "d46",
+   "kind": "INDEL",
+   "sample": "HCC1395T",
+   "unplaced_pass": 43,
+   "processed": 43,
+   "with_context": 43,
+   "categories": {
+    "population": 34,
+    "germline": 9
+   },
+   "pop_ingraph": 3,
+   "pop_hprc": 34,
+   "multi_copy": 2,
+   "tumor_only_multi_copy": 0,
+   "eval_nobed": {
+    "tp": 99,
+    "fp": 125,
+    "unplaced_pass": 43,
+    "recall": 0.7444,
+    "placed_only": [
+     0.442,
+     0.5546
+    ],
+    "all_unplaced_fp": [
+     0.3708,
+     0.495
+    ],
+    "after_graph_pon": [
+     0.4249,
+     0.541
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.4249,
+     0.541
+    ],
+    "remaining_unplaced_after_graph_pon": 9.0,
+    "unplaced_share_of_pass": 0.161,
+    "unplaced_share_after_graph_pon": 0.0386
+   },
+   "eval_bed": {
+    "tp": 99,
+    "fp": 89,
+    "unplaced_pass": 43.0,
+    "recall": 0.7444,
+    "placed_only": [
+     0.5266,
+     0.6168
+    ],
+    "all_unplaced_fp": [
+     0.4286,
+     0.544
+    ],
+    "after_graph_pon": [
+     0.5025,
+     0.6
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.5025,
+     0.6
+    ],
+    "remaining_unplaced_after_graph_pon": 9.0,
+    "unplaced_share_of_pass": 0.1861,
+    "unplaced_share_after_graph_pon": 0.0457
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "source": "m6indel",
+   "set": "HCC1395T_ONT_d46",
+   "platform": "ONT",
+   "purity": "P100",
+   "rtype": "in-sample",
+   "model": "HCC1395T_ONT",
+   "graph": "d46",
+   "kind": "INDEL",
+   "sample": "HCC1395T",
+   "unplaced_pass": 1,
+   "processed": 1,
+   "with_context": 1,
+   "categories": {
+    "germline": 1
+   },
+   "pop_ingraph": 0,
+   "pop_hprc": 0,
+   "multi_copy": 0,
+   "tumor_only_multi_copy": 0,
+   "eval_nobed": {
+    "tp": 80,
+    "fp": 109,
+    "unplaced_pass": 1,
+    "recall": 0.6015,
+    "placed_only": [
+     0.4233,
+     0.4969
+    ],
+    "all_unplaced_fp": [
+     0.4211,
+     0.4954
+    ],
+    "after_graph_pon": [
+     0.4211,
+     0.4954
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.4211,
+     0.4954
+    ],
+    "remaining_unplaced_after_graph_pon": 1.0,
+    "unplaced_share_of_pass": 0.0053,
+    "unplaced_share_after_graph_pon": 0.0053
+   },
+   "eval_bed": {
+    "tp": 80,
+    "fp": 83,
+    "unplaced_pass": 1.0,
+    "recall": 0.6015,
+    "placed_only": [
+     0.4908,
+     0.5405
+    ],
+    "all_unplaced_fp": [
+     0.4878,
+     0.5387
+    ],
+    "after_graph_pon": [
+     0.4878,
+     0.5387
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.4878,
+     0.5387
+    ],
+    "remaining_unplaced_after_graph_pon": 1.0,
+    "unplaced_share_of_pass": 0.0061,
+    "unplaced_share_after_graph_pon": 0.0061
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "source": "m6indel",
+   "set": "HCC1395T_PacBio_d46",
+   "platform": "PacBio",
+   "purity": "P100",
+   "rtype": "in-sample",
+   "model": "HCC1395T_PacBio",
+   "graph": "d46",
+   "kind": "INDEL",
+   "sample": "HCC1395T",
+   "unplaced_pass": 10,
+   "processed": 10,
+   "with_context": 10,
+   "categories": {
+    "population": 8,
+    "germline": 1,
+    "tumor_only": 1
+   },
+   "pop_ingraph": 3,
+   "pop_hprc": 8,
+   "multi_copy": 4,
+   "tumor_only_multi_copy": 0,
+   "eval_nobed": {
+    "tp": 91,
+    "fp": 112,
+    "unplaced_pass": 10,
+    "recall": 0.6842,
+    "placed_only": [
+     0.4483,
+     0.5417
+    ],
+    "all_unplaced_fp": [
+     0.4272,
+     0.526
+    ],
+    "after_graph_pon": [
+     0.4439,
+     0.5385
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.4488,
+     0.542
+    ],
+    "remaining_unplaced_after_graph_pon": 2.0,
+    "unplaced_share_of_pass": 0.0469,
+    "unplaced_share_after_graph_pon": 0.0098
+   },
+   "eval_bed": {
+    "tp": 91,
+    "fp": 83,
+    "unplaced_pass": 7.0,
+    "recall": 0.6842,
+    "placed_only": [
+     0.523,
+     0.5928
+    ],
+    "all_unplaced_fp": [
+     0.5028,
+     0.5796
+    ],
+    "after_graph_pon": [
+     0.517,
+     0.589
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.5227,
+     0.5927
+    ],
+    "remaining_unplaced_after_graph_pon": 2.0,
+    "unplaced_share_of_pass": 0.0387,
+    "unplaced_share_after_graph_pon": 0.0114
+   }
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "source": "m6indel",
+   "set": "HG008T_Illumina_d46",
+   "platform": "Illumina",
+   "purity": "P100",
+   "rtype": "in-sample",
+   "model": "HG008T_Illumina",
+   "graph": "d46",
+   "kind": "INDEL",
+   "sample": "HG008T",
+   "unplaced_pass": 147,
+   "processed": 147,
+   "with_context": 147,
+   "categories": {
+    "germline": 16,
+    "population": 125,
+    "tumor_only": 6
+   },
+   "pop_ingraph": 2,
+   "pop_hprc": 123,
+   "multi_copy": 3,
+   "tumor_only_multi_copy": 1,
+   "eval_nobed": {
+    "tp": 68,
+    "fp": 123,
+    "unplaced_pass": 147,
+    "recall": 0.1071,
+    "placed_only": [
+     0.356,
+     0.1646
+    ],
+    "all_unplaced_fp": [
+     0.2012,
+     0.1398
+    ],
+    "after_graph_pon": [
+     0.3192,
+     0.1604
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.3474,
+     0.1637
+    ],
+    "remaining_unplaced_after_graph_pon": 22.0,
+    "unplaced_share_of_pass": 0.4349,
+    "unplaced_share_after_graph_pon": 0.1033
+   },
+   "eval_bed": {
+    "tp": 65,
+    "fp": 108,
+    "unplaced_pass": 125.0,
+    "recall": 0.1107,
+    "placed_only": [
+     0.3757,
+     0.1711
+    ],
+    "all_unplaced_fp": [
+     0.2181,
+     0.1469
+    ],
+    "after_graph_pon": [
+     0.3368,
+     0.1667
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.3627,
+     0.1697
+    ],
+    "remaining_unplaced_after_graph_pon": 20.0,
+    "unplaced_share_of_pass": 0.4195,
+    "unplaced_share_after_graph_pon": 0.1036
+   }
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "source": "m6indel",
+   "set": "HG008T_ONT_d46",
+   "platform": "ONT",
+   "purity": "P100",
+   "rtype": "in-sample",
+   "model": "HG008T_ONT",
+   "graph": "d46",
+   "kind": "INDEL",
+   "sample": "HG008T",
+   "unplaced_pass": 6,
+   "processed": 6,
+   "with_context": 6,
+   "categories": {
+    "population": 3,
+    "germline": 3
+   },
+   "pop_ingraph": 0,
+   "pop_hprc": 3,
+   "multi_copy": 3,
+   "tumor_only_multi_copy": 0,
+   "eval_nobed": {
+    "tp": 49,
+    "fp": 51,
+    "unplaced_pass": 6,
+    "recall": 0.0772,
+    "placed_only": [
+     0.49,
+     0.1333
+    ],
+    "all_unplaced_fp": [
+     0.4623,
+     0.1323
+    ],
+    "after_graph_pon": [
+     0.4757,
+     0.1328
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.4757,
+     0.1328
+    ],
+    "remaining_unplaced_after_graph_pon": 3.0,
+    "unplaced_share_of_pass": 0.0566,
+    "unplaced_share_after_graph_pon": 0.0291
+   },
+   "eval_bed": {
+    "tp": 47,
+    "fp": 43,
+    "unplaced_pass": 3.0,
+    "recall": 0.0801,
+    "placed_only": [
+     0.5222,
+     0.1388
+    ],
+    "all_unplaced_fp": [
+     0.5054,
+     0.1382
+    ],
+    "after_graph_pon": [
+     0.5222,
+     0.1388
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.5222,
+     0.1388
+    ],
+    "remaining_unplaced_after_graph_pon": 0.0,
+    "unplaced_share_of_pass": 0.0323,
+    "unplaced_share_after_graph_pon": 0.0
+   }
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "source": "m6indel",
+   "set": "HG008T_PacBio_d46",
+   "platform": "PacBio",
+   "purity": "P100",
+   "rtype": "in-sample",
+   "model": "HG008T_PacBio",
+   "graph": "d46",
+   "kind": "INDEL",
+   "sample": "HG008T",
+   "unplaced_pass": 35,
+   "processed": 35,
+   "with_context": 35,
+   "categories": {
+    "germline": 9,
+    "population": 25,
+    "tumor_only": 1
+   },
+   "pop_ingraph": 2,
+   "pop_hprc": 24,
+   "multi_copy": 6,
+   "tumor_only_multi_copy": 1,
+   "eval_nobed": {
+    "tp": 99,
+    "fp": 125,
+    "unplaced_pass": 35,
+    "recall": 0.1559,
+    "placed_only": [
+     0.442,
+     0.2305
+    ],
+    "all_unplaced_fp": [
+     0.3822,
+     0.2215
+    ],
+    "after_graph_pon": [
+     0.4231,
+     0.2278
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.4274,
+     0.2285
+    ],
+    "remaining_unplaced_after_graph_pon": 10.0,
+    "unplaced_share_of_pass": 0.1351,
+    "unplaced_share_after_graph_pon": 0.0427
+   },
+   "eval_bed": {
+    "tp": 94,
+    "fp": 107,
+    "unplaced_pass": 28.0,
+    "recall": 0.1601,
+    "placed_only": [
+     0.4677,
+     0.2386
+    ],
+    "all_unplaced_fp": [
+     0.4105,
+     0.2304
+    ],
+    "after_graph_pon": [
+     0.4519,
+     0.2365
+    ],
+    "after_graph_pon_tumor_only_tp": [
+     0.4567,
+     0.2371
+    ],
+    "remaining_unplaced_after_graph_pon": 7.0,
+    "unplaced_share_of_pass": 0.1223,
+    "unplaced_share_after_graph_pon": 0.0337
+   }
+  }
+ ],
+ "gold": [],
+ "controls": [
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "n": 17,
+   "pop": 0,
+   "asm": {
+    "unsupported": 6,
+    "tumor_only": 10,
+    "germline": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "n": 48,
+   "pop": 12,
+   "asm": {
+    "germline": 47,
+    "unsupported": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "n": 1,
+   "pop": 0,
+   "asm": {
+    "unsupported": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "n": 118,
+   "pop": 101,
+   "asm": {
+    "germline": 109,
+    "tumor_only": 6,
+    "unsupported": 3
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "n": 11,
+   "pop": 0,
+   "asm": {
+    "unsupported": 3,
+    "tumor_only": 8
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "n": 45,
+   "pop": 1,
+   "asm": {
+    "germline": 33,
+    "unsupported": 12
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "n": 1,
+   "pop": 0,
+   "asm": {
+    "germline": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "n": 2,
+   "pop": 1,
+   "asm": {
+    "unsupported": 1,
+    "tumor_only": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "n": 2,
+   "pop": 2,
+   "asm": {
+    "unverifiable": 1,
+    "unsupported": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "n": 14,
+   "pop": 0,
+   "asm": {
+    "tumor_only": 10,
+    "unsupported": 3,
+    "germline": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "n": 26,
+   "pop": 4,
+   "asm": {
+    "germline": 22,
+    "unverifiable": 1,
+    "unsupported": 3
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "n": 1,
+   "pop": 1,
+   "asm": {
+    "germline": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "n": 13,
+   "pop": 12,
+   "asm": {
+    "germline": 11,
+    "unsupported": 1,
+    "tumor_only": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "n": 2,
+   "pop": 2,
+   "asm": {
+    "unverifiable": 2
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "n": 99,
+   "pop": 0,
+   "asm": {
+    "tumor_only": 61,
+    "unsupported": 38
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "n": 125,
+   "pop": 23,
+   "asm": {
+    "germline": 89,
+    "tumor_only": 25,
+    "unsupported": 11
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "n": 3,
+   "pop": 0,
+   "asm": {
+    "germline": 3
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "n": 43,
+   "pop": 34,
+   "asm": {
+    "germline": 43
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "n": 80,
+   "pop": 0,
+   "asm": {
+    "tumor_only": 56,
+    "unsupported": 24
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "n": 109,
+   "pop": 9,
+   "asm": {
+    "germline": 63,
+    "unsupported": 27,
+    "tumor_only": 19
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "n": 3,
+   "pop": 0,
+   "asm": {
+    "germline": 3
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "n": 1,
+   "pop": 0,
+   "asm": {
+    "germline": 1
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "n": 2,
+   "pop": 2,
+   "asm": {
+    "unverifiable": 1,
+    "unsupported": 1
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "n": 91,
+   "pop": 0,
+   "asm": {
+    "tumor_only": 60,
+    "unsupported": 31
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "n": 112,
+   "pop": 16,
+   "asm": {
+    "germline": 73,
+    "tumor_only": 21,
+    "unsupported": 18
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "n": 47,
+   "pop": 11,
+   "asm": {
+    "germline": 42,
+    "tumor_only": 3,
+    "unsupported": 2
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "n": 10,
+   "pop": 8,
+   "asm": {
+    "germline": 9,
+    "tumor_only": 1
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "n": 2,
+   "pop": 2,
+   "asm": {
+    "unverifiable": 1,
+    "unsupported": 1
+   }
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "n": 68,
+   "pop": 4,
+   "asm": {
+    "tumor_only": 67,
+    "germline": 1
+   }
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "n": 123,
+   "pop": 39,
+   "asm": {
+    "germline": 110,
+    "tumor_only": 9,
+    "unsupported": 4
+   }
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "n": 1,
+   "pop": 1,
+   "asm": {
+    "germline": 1
+   }
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "n": 147,
+   "pop": 125,
+   "asm": {
+    "germline": 118,
+    "tumor_only": 25,
+    "unsupported": 3,
+    "unverifiable": 1
+   }
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "n": 3,
+   "pop": 3,
+   "asm": {
+    "tumor_only": 3
+   }
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "n": 49,
+   "pop": 0,
+   "asm": {
+    "tumor_only": 48,
+    "germline": 1
+   }
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "n": 51,
+   "pop": 6,
+   "asm": {
+    "germline": 45,
+    "tumor_only": 4,
+    "unsupported": 2
+   }
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "n": 6,
+   "pop": 3,
+   "asm": {
+    "germline": 6
+   }
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "n": 1,
+   "pop": 1,
+   "asm": {
+    "tumor_only": 1
+   }
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "n": 99,
+   "pop": 13,
+   "asm": {
+    "tumor_only": 98,
+    "germline": 1
+   }
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "n": 125,
+   "pop": 28,
+   "asm": {
+    "germline": 109,
+    "tumor_only": 5,
+    "unsupported": 11
+   }
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "n": 12,
+   "pop": 4,
+   "asm": {
+    "germline": 7,
+    "tumor_only": 4,
+    "unsupported": 1
+   }
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "n": 35,
+   "pop": 25,
+   "asm": {
+    "germline": 31,
+    "tumor_only": 4
+   }
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "n": 3,
+   "pop": 3,
+   "asm": {
+    "tumor_only": 3
+   }
+  }
+ ],
+ "grid": [
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 17,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 17,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 17,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 17,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 17,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 17,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 17,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 17,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 17,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 17,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 17,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 17,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 17,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 17,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 17,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 17,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 48,
+   "tagged": 26
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 48,
+   "tagged": 24
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 48,
+   "tagged": 23
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 48,
+   "tagged": 23
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 48,
+   "tagged": 17
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 48,
+   "tagged": 16
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 48,
+   "tagged": 15
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 48,
+   "tagged": 15
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 48,
+   "tagged": 16
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 48,
+   "tagged": 15
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 48,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 48,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 48,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 48,
+   "tagged": 7
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 48,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 48,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 118,
+   "tagged": 118
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 118,
+   "tagged": 118
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 118,
+   "tagged": 118
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 118,
+   "tagged": 118
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 118,
+   "tagged": 116
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 118,
+   "tagged": 116
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 118,
+   "tagged": 114
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 118,
+   "tagged": 113
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 118,
+   "tagged": 111
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 118,
+   "tagged": 108
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 118,
+   "tagged": 94
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 118,
+   "tagged": 84
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 118,
+   "tagged": 101
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 118,
+   "tagged": 89
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 118,
+   "tagged": 60
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 118,
+   "tagged": 24
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 11,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 11,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 11,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 11,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 11,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 11,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 11,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 11,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 11,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 11,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 11,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 11,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 11,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 11,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 11,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 11,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 45,
+   "tagged": 11
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 45,
+   "tagged": 10
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 45,
+   "tagged": 10
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 45,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 45,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 45,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 45,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 45,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 45,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 45,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 45,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 45,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 45,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 45,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 45,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 45,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 14,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 14,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 14,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 14,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 14,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 14,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 14,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 14,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 14,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 14,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 14,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 14,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 14,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 14,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 14,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 14,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 26,
+   "tagged": 11
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 26,
+   "tagged": 11
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 26,
+   "tagged": 10
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 26,
+   "tagged": 10
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 26,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 26,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 26,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 26,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 26,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 26,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 26,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 26,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 26,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 26,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 26,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 26,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 13,
+   "tagged": 13
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 13,
+   "tagged": 13
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 13,
+   "tagged": 13
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 13,
+   "tagged": 13
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 13,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 13,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 13,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 13,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 13,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 13,
+   "tagged": 11
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 13,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 13,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 13,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 13,
+   "tagged": 11
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 13,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 13,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 99,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 99,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 99,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 99,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 99,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 99,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 99,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 99,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 99,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 99,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 99,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 99,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 99,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 99,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 99,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 99,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 125,
+   "tagged": 54
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 125,
+   "tagged": 52
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 125,
+   "tagged": 48
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 125,
+   "tagged": 46
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 125,
+   "tagged": 28
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 125,
+   "tagged": 26
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 125,
+   "tagged": 20
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 125,
+   "tagged": 17
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 125,
+   "tagged": 25
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 125,
+   "tagged": 21
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 125,
+   "tagged": 15
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 125,
+   "tagged": 11
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 125,
+   "tagged": 23
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 125,
+   "tagged": 16
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 125,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 125,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 43,
+   "tagged": 43
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 43,
+   "tagged": 43
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 43,
+   "tagged": 43
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 43,
+   "tagged": 43
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 43,
+   "tagged": 42
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 43,
+   "tagged": 42
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 43,
+   "tagged": 40
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 43,
+   "tagged": 40
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 43,
+   "tagged": 35
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 43,
+   "tagged": 34
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 43,
+   "tagged": 23
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 43,
+   "tagged": 17
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 43,
+   "tagged": 34
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 43,
+   "tagged": 33
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 43,
+   "tagged": 18
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 43,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 80,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 80,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 80,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 80,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 80,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 80,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 80,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 80,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 80,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 80,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 80,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 80,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 80,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 80,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 80,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 80,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 109,
+   "tagged": 26
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 109,
+   "tagged": 26
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 109,
+   "tagged": 22
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 109,
+   "tagged": 21
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 109,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 109,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 109,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 109,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 109,
+   "tagged": 7
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 109,
+   "tagged": 7
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 109,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 109,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 109,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 109,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 109,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 109,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 91,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 91,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 91,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 91,
+   "tagged": 12
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 91,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 91,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 91,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 91,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 91,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 91,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 91,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 91,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 91,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 91,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 91,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 91,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 112,
+   "tagged": 42
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 112,
+   "tagged": 41
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 112,
+   "tagged": 39
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 112,
+   "tagged": 39
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 112,
+   "tagged": 18
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 112,
+   "tagged": 16
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 112,
+   "tagged": 11
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 112,
+   "tagged": 11
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 112,
+   "tagged": 14
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 112,
+   "tagged": 10
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 112,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 112,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 112,
+   "tagged": 16
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 112,
+   "tagged": 11
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 112,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 112,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 47,
+   "tagged": 25
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 47,
+   "tagged": 24
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 47,
+   "tagged": 21
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 47,
+   "tagged": 21
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 47,
+   "tagged": 14
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 47,
+   "tagged": 10
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 47,
+   "tagged": 6
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 47,
+   "tagged": 6
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 47,
+   "tagged": 13
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 47,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 47,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 47,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 47,
+   "tagged": 11
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 47,
+   "tagged": 7
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 47,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 47,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 10,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 10,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 10,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 10,
+   "tagged": 7
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 10,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 10,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 10,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 10,
+   "tagged": 7
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 10,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 10,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 10,
+   "tagged": 7
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 10,
+   "tagged": 6
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 10,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 10,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 10,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 10,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 2,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 2,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 2,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 68,
+   "tagged": 35
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 68,
+   "tagged": 35
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 68,
+   "tagged": 35
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 68,
+   "tagged": 35
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 68,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 68,
+   "tagged": 6
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 68,
+   "tagged": 6
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 68,
+   "tagged": 6
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 68,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 68,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 68,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 68,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 68,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 68,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 68,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 68,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 123,
+   "tagged": 75
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 123,
+   "tagged": 66
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 123,
+   "tagged": 61
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 123,
+   "tagged": 60
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 123,
+   "tagged": 44
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 123,
+   "tagged": 31
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 123,
+   "tagged": 24
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 123,
+   "tagged": 22
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 123,
+   "tagged": 41
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 123,
+   "tagged": 26
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 123,
+   "tagged": 17
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 123,
+   "tagged": 14
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 123,
+   "tagged": 39
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 123,
+   "tagged": 20
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 123,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 123,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 147,
+   "tagged": 145
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 147,
+   "tagged": 145
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 147,
+   "tagged": 144
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 147,
+   "tagged": 144
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 147,
+   "tagged": 143
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 147,
+   "tagged": 143
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 147,
+   "tagged": 140
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 147,
+   "tagged": 137
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 147,
+   "tagged": 128
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 147,
+   "tagged": 123
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 147,
+   "tagged": 102
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 147,
+   "tagged": 91
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 147,
+   "tagged": 125
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 147,
+   "tagged": 110
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 147,
+   "tagged": 66
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 147,
+   "tagged": 29
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 49,
+   "tagged": 22
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 49,
+   "tagged": 22
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 49,
+   "tagged": 22
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 49,
+   "tagged": 22
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 49,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 49,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 49,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 49,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 49,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 49,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 49,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 49,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 49,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 49,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 49,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 49,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 51,
+   "tagged": 24
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 51,
+   "tagged": 21
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 51,
+   "tagged": 20
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 51,
+   "tagged": 19
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 51,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 51,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 51,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 51,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 51,
+   "tagged": 6
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 51,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 51,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 51,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 51,
+   "tagged": 6
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 51,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 51,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 51,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 6,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 6,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 6,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 6,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 6,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 6,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 6,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 6,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 6,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 6,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 6,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 6,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 6,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 6,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 6,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 6,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 1,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 1,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 99,
+   "tagged": 64
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 99,
+   "tagged": 64
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 99,
+   "tagged": 64
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 99,
+   "tagged": 64
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 99,
+   "tagged": 30
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 99,
+   "tagged": 26
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 99,
+   "tagged": 25
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 99,
+   "tagged": 25
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 99,
+   "tagged": 14
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 99,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 99,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 99,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 99,
+   "tagged": 13
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 99,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 99,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_tp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 99,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 125,
+   "tagged": 83
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 125,
+   "tagged": 80
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 125,
+   "tagged": 78
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 125,
+   "tagged": 77
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 125,
+   "tagged": 47
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 125,
+   "tagged": 39
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 125,
+   "tagged": 35
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 125,
+   "tagged": 34
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 125,
+   "tagged": 30
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 125,
+   "tagged": 15
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 125,
+   "tagged": 6
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 125,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 125,
+   "tagged": 28
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 125,
+   "tagged": 13
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 125,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_fp",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 125,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 12,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 12,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 12,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 12,
+   "tagged": 9
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 12,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 12,
+   "tagged": 8
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 12,
+   "tagged": 6
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 12,
+   "tagged": 6
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 12,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 12,
+   "tagged": 5
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 12,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 12,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 12,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 12,
+   "tagged": 4
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 12,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "ctrl_pon",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 12,
+   "tagged": 0
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 35,
+   "tagged": 31
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 35,
+   "tagged": 30
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 35,
+   "tagged": 30
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 35,
+   "tagged": 30
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 35,
+   "tagged": 28
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 35,
+   "tagged": 27
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 35,
+   "tagged": 25
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 35,
+   "tagged": 22
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 35,
+   "tagged": 25
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 35,
+   "tagged": 22
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 35,
+   "tagged": 13
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 35,
+   "tagged": 7
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 35,
+   "tagged": 25
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 35,
+   "tagged": 22
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 35,
+   "tagged": 10
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "unplaced_pass",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 35,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "5",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "10",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "15",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 1,
+   "n": 3,
+   "tagged": 3
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 2,
+   "n": 3,
+   "tagged": 2
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 5,
+   "n": 3,
+   "tagged": 1
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "group": "gold",
+   "flank": "A",
+   "min_ac": 9,
+   "n": 3,
+   "tagged": 0
+  }
+ ],
+ "strata": [
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "stratum": "homopolymer>=7",
+   "n": 107,
+   "categories": {
+    "population": 91,
+    "tumor_only": 3,
+    "germline": 12,
+    "unsupported": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "stratum": "STR",
+   "n": 10,
+   "categories": {
+    "population": 9,
+    "germline": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "stratum": "other",
+   "n": 1,
+   "categories": {
+    "population": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "stratum": "homopolymer>=7",
+   "n": 2,
+   "categories": {
+    "population": 1,
+    "tumor_only": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "stratum": "STR",
+   "n": 0,
+   "categories": {}
+  },
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "stratum": "other",
+   "n": 0,
+   "categories": {}
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "stratum": "homopolymer>=7",
+   "n": 6,
+   "categories": {
+    "population": 5,
+    "tumor_only": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "stratum": "STR",
+   "n": 0,
+   "categories": {}
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "stratum": "other",
+   "n": 7,
+   "categories": {
+    "population": 7
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "stratum": "homopolymer>=7",
+   "n": 31,
+   "categories": {
+    "population": 25,
+    "germline": 6
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "stratum": "STR",
+   "n": 11,
+   "categories": {
+    "population": 8,
+    "germline": 3
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "stratum": "other",
+   "n": 1,
+   "categories": {
+    "population": 1
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "stratum": "homopolymer>=7",
+   "n": 0,
+   "categories": {}
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "stratum": "STR",
+   "n": 1,
+   "categories": {
+    "germline": 1
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "stratum": "other",
+   "n": 0,
+   "categories": {}
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "stratum": "homopolymer>=7",
+   "n": 0,
+   "categories": {}
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "stratum": "STR",
+   "n": 6,
+   "categories": {
+    "population": 4,
+    "germline": 1,
+    "tumor_only": 1
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "stratum": "other",
+   "n": 4,
+   "categories": {
+    "population": 4
+   }
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "stratum": "homopolymer>=7",
+   "n": 138,
+   "categories": {
+    "population": 120,
+    "tumor_only": 6,
+    "germline": 12
+   }
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "stratum": "STR",
+   "n": 5,
+   "categories": {
+    "germline": 1,
+    "population": 4
+   }
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "stratum": "other",
+   "n": 4,
+   "categories": {
+    "germline": 3,
+    "population": 1
+   }
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "stratum": "homopolymer>=7",
+   "n": 2,
+   "categories": {
+    "population": 2
+   }
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "stratum": "STR",
+   "n": 1,
+   "categories": {
+    "germline": 1
+   }
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "stratum": "other",
+   "n": 3,
+   "categories": {
+    "population": 1,
+    "germline": 2
+   }
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "stratum": "homopolymer>=7",
+   "n": 25,
+   "categories": {
+    "population": 21,
+    "germline": 3,
+    "tumor_only": 1
+   }
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "stratum": "STR",
+   "n": 5,
+   "categories": {
+    "germline": 2,
+    "population": 3
+   }
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "stratum": "other",
+   "n": 5,
+   "categories": {
+    "germline": 4,
+    "population": 1
+   }
+  }
+ ],
+ "cross_platform": [
+  {
+   "group": "m6indel/d46/COLO829T/INDEL",
+   "name": "m6indel__COLO829T_Illumina__vcf_chr1",
+   "platforms": 3,
+   "unplaced_pass": 118,
+   "in_another": 4,
+   "by_category": {
+    "population": {
+     "0": 98,
+     "1": 3
+    },
+    "tumor_only": {
+     "0": 2,
+     "2": 1
+    },
+    "germline": {
+     "0": 13
+    },
+    "unsupported": {
+     "0": 1
+    }
+   }
+  },
+  {
+   "group": "m6indel/d46/COLO829T/INDEL",
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "platforms": 3,
+   "unplaced_pass": 2,
+   "in_another": 1,
+   "by_category": {
+    "population": {
+     "0": 1
+    },
+    "tumor_only": {
+     "2": 1
+    }
+   }
+  },
+  {
+   "group": "m6indel/d46/COLO829T/INDEL",
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "platforms": 3,
+   "unplaced_pass": 13,
+   "in_another": 4,
+   "by_category": {
+    "population": {
+     "0": 9,
+     "1": 3
+    },
+    "tumor_only": {
+     "2": 1
+    }
+   }
+  },
+  {
+   "group": "m6indel/d46/HCC1395T/INDEL",
+   "name": "m6indel__HCC1395T_Illumina__vcf_chr1",
+   "platforms": 3,
+   "unplaced_pass": 43,
+   "in_another": 3,
+   "by_category": {
+    "population": {
+     "0": 32,
+     "1": 2
+    },
+    "germline": {
+     "0": 8,
+     "2": 1
+    }
+   }
+  },
+  {
+   "group": "m6indel/d46/HCC1395T/INDEL",
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "platforms": 3,
+   "unplaced_pass": 1,
+   "in_another": 1,
+   "by_category": {
+    "germline": {
+     "2": 1
+    }
+   }
+  },
+  {
+   "group": "m6indel/d46/HCC1395T/INDEL",
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "platforms": 3,
+   "unplaced_pass": 10,
+   "in_another": 3,
+   "by_category": {
+    "population": {
+     "1": 2,
+     "0": 6
+    },
+    "germline": {
+     "2": 1
+    },
+    "tumor_only": {
+     "0": 1
+    }
+   }
+  },
+  {
+   "group": "m6indel/d46/HG008T/INDEL",
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "platforms": 3,
+   "unplaced_pass": 147,
+   "in_another": 21,
+   "by_category": {
+    "germline": {
+     "0": 14,
+     "1": 2
+    },
+    "population": {
+     "0": 107,
+     "1": 16,
+     "2": 2
+    },
+    "tumor_only": {
+     "0": 5,
+     "1": 1
+    }
+   }
+  },
+  {
+   "group": "m6indel/d46/HG008T/INDEL",
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "platforms": 3,
+   "unplaced_pass": 6,
+   "in_another": 5,
+   "by_category": {
+    "population": {
+     "2": 2,
+     "0": 1
+    },
+    "germline": {
+     "1": 3
+    }
+   }
+  },
+  {
+   "group": "m6indel/d46/HG008T/INDEL",
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "platforms": 3,
+   "unplaced_pass": 35,
+   "in_another": 24,
+   "by_category": {
+    "germline": {
+     "0": 4,
+     "1": 5
+    },
+    "population": {
+     "1": 16,
+     "2": 2,
+     "0": 7
+    },
+    "tumor_only": {
+     "1": 1
+    }
+   }
+  }
+ ],
+ "gold_in_runs": [
+  {
+   "name": "m6indel__COLO829T_ONT__vcf_chr1",
+   "gold_with_tensor": 2,
+   "pass_unplaced": 0,
+   "pass_and_tagged": 0,
+   "tagged": 2,
+   "asm": {
+    "unverifiable": 1,
+    "unsupported": 1
+   }
+  },
+  {
+   "name": "m6indel__COLO829T_fiberseq__vcf_chr1",
+   "gold_with_tensor": 2,
+   "pass_unplaced": 0,
+   "pass_and_tagged": 0,
+   "tagged": 2,
+   "asm": {
+    "unverifiable": 2
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_ONT__vcf_chr1",
+   "gold_with_tensor": 2,
+   "pass_unplaced": 0,
+   "pass_and_tagged": 0,
+   "tagged": 2,
+   "asm": {
+    "unverifiable": 1,
+    "unsupported": 1
+   }
+  },
+  {
+   "name": "m6indel__HCC1395T_PacBio__vcf_chr1",
+   "gold_with_tensor": 2,
+   "pass_unplaced": 0,
+   "pass_and_tagged": 0,
+   "tagged": 2,
+   "asm": {
+    "unverifiable": 1,
+    "unsupported": 1
+   }
+  },
+  {
+   "name": "m6indel__HG008T_Illumina__vcf_chr1",
+   "gold_with_tensor": 3,
+   "pass_unplaced": 0,
+   "pass_and_tagged": 0,
+   "tagged": 3,
+   "asm": {
+    "tumor_only": 3
+   }
+  },
+  {
+   "name": "m6indel__HG008T_ONT__vcf_chr1",
+   "gold_with_tensor": 1,
+   "pass_unplaced": 0,
+   "pass_and_tagged": 0,
+   "tagged": 1,
+   "asm": {
+    "tumor_only": 1
+   }
+  },
+  {
+   "name": "m6indel__HG008T_PacBio__vcf_chr1",
+   "gold_with_tensor": 3,
+   "pass_unplaced": 0,
+   "pass_and_tagged": 0,
+   "tagged": 3,
+   "asm": {
+    "tumor_only": 3
+   }
+  }
+ ]
+}

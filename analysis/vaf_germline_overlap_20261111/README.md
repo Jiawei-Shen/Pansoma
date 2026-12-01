@@ -105,3 +105,25 @@ every normal by construction):
 
 `tmp/vaf_germline_overlap_20261111/` (`count_vaf.sh`, `count_vaf_hcc1395t_pacbio_local.sh`, `overlap.sh`, `jobs.txt`, `logs/`;
 git-ignored).
+
+## 3. Germline VAF in the tumor reads (`germline_vaf/`, 2026-12-01)
+
+For the comparison with the somatic truth VAFs of section 1: the VAF, in the tumor reads, of the matched normal's
+germline alleles.
+
+- `sample_sites.py`: the germline truth of section 2 (scope `bed`: FILTER PASS or ".", inside the germline BED, chr1-22),
+  SNVs and anchored insertions / deletions of at most 50 bp that the normal's genotype carries; per tumor a fixed random
+  sample (numpy default_rng 20261201) of 10,000 SNVs and 10,000 INDELs, the same sites for both platforms
+  (`sites/<T>.germline_sites.tsv`, `sites/sample_counts.json`). NORMAL_ZYG = copies of the allele in the normal's
+  genotype (het / hom).
+- Counts: `truth_vaf/count_vaf.py`, unchanged rules. BAMs: HG008T and HCC1395T as in section 1; COLO829T from reads as
+  well (section 1 uses the SMaHT INFO values there): the SMaHT Illumina WGS BAM
+  (`/scratch/qfu/COLO829T_WGS/SMHTCOLO829T-...sentieon_bwamem_202308.01_GRCh38.aligned.sorted.bam`, whole genome) and the
+  Fiber-seq BAM (`/scratch/qfu/COLO829T_fiberseq/hg38/COLO829T_hg38_PacBio.bam`). The three long-read BAMs were counted
+  from copies on the nodes' local disks.
+- `finish.py` -> `<T>_<Illumina|PacBio>.germline_vaf.tsv` (count_vaf.py's columns + NORMAL_ZYG); `summary.md`: n, DP 0,
+  median DP, VAF quartiles and the share below 0.1 per tumor, platform, type and normal genotype. Alleles without a
+  read keep VAF 0 (0-108 per file): filter `DP > 0`.
+- Homozygous germline SNVs have median VAF 1.000 in every set; heterozygous ones median 0.486-0.500 with 18-31 % below
+  0.1 (Q25-Q75 0.011-0.931 on HG008T, 0.311-0.673 on COLO829T, 0.000-1.000 on HCC1395T).
+- Jobs 498468-498474, scripts and logs in `tmp/germline_vaf_20261201/` (git-ignored).

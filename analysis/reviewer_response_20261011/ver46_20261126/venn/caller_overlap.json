@@ -1,0 +1,1208 @@
+{
+ "SNV|HG008T_Illumina": {
+  "label": "HG008T Illumina",
+  "truth": 697,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/snv_newpipe_20261109/multicancer6_Illumina_SNV_newpipe/vcf_chr1_HG008T_Illumina_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 1001,
+    "tp_call": 541,
+    "fp": 460,
+    "tp_baseline": 541,
+    "fn": 156,
+    "precision": 0.5405,
+    "recall": 0.7762,
+    "f1": 0.6372,
+    "tp_calls_with_a_truth_key": 541,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/HG008T_Illumina/SNV/eval_bed/pass_pon",
+    "calls": 1649,
+    "tp_call": 620,
+    "fp": 1029,
+    "tp_baseline": 620,
+    "fn": 77,
+    "precision": 0.376,
+    "recall": 0.8895,
+    "f1": 0.5286,
+    "tp_calls_with_a_truth_key": 620,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/HG008T_Illumina/SNV/eval_bed/pass_pon",
+    "calls": 1435,
+    "tp_call": 589,
+    "fp": 846,
+    "tp_baseline": 589,
+    "fn": 108,
+    "precision": 0.4105,
+    "recall": 0.8451,
+    "f1": 0.5525,
+    "tp_calls_with_a_truth_key": 589,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 71,
+   "TC": 0,
+   "TD": 6,
+   "TDC": 79,
+   "TP": 3,
+   "TPC": 3,
+   "TPD": 28,
+   "TPDC": 507,
+   "C": 106,
+   "D": 276,
+   "DC": 363,
+   "P": 60,
+   "PC": 10,
+   "PD": 23,
+   "PDC": 367
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "SNV|HG008T_PacBio": {
+  "label": "HG008T PacBio HiFi",
+  "truth": 697,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/snv_newpipe_20261109/multicancer6_PacBio_SNV_newpipe/vcf_chr1_HG008T_PacBio_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 1046,
+    "tp_call": 567,
+    "fp": 479,
+    "tp_baseline": 567,
+    "fn": 130,
+    "precision": 0.5421,
+    "recall": 0.8135,
+    "f1": 0.6506,
+    "tp_calls_with_a_truth_key": 567,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/HG008T_PacBio/SNV/eval_bed/pass_pon",
+    "calls": 1321,
+    "tp_call": 562,
+    "fp": 759,
+    "tp_baseline": 562,
+    "fn": 135,
+    "precision": 0.4254,
+    "recall": 0.8063,
+    "f1": 0.557,
+    "tp_calls_with_a_truth_key": 562,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/HG008T_PacBio/SNV/eval_bed/pass_pon",
+    "calls": 1292,
+    "tp_call": 588,
+    "fp": 704,
+    "tp_baseline": 588,
+    "fn": 109,
+    "precision": 0.4551,
+    "recall": 0.8436,
+    "f1": 0.5913,
+    "tp_calls_with_a_truth_key": 588,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 71,
+   "TC": 15,
+   "TD": 8,
+   "TDC": 36,
+   "TP": 11,
+   "TPC": 38,
+   "TPD": 19,
+   "TPDC": 499,
+   "C": 64,
+   "D": 148,
+   "DC": 210,
+   "P": 30,
+   "PC": 48,
+   "PD": 19,
+   "PDC": 382
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "SNV|HG008T_ONT": {
+  "label": "HG008T ONT",
+  "truth": 697,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/snv_newpipe_20261109/multicancer6_ONT_SNV_newpipe/vcf_chr1_HG008T_ONT_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 730,
+    "tp_call": 457,
+    "fp": 273,
+    "tp_baseline": 457,
+    "fn": 240,
+    "precision": 0.626,
+    "recall": 0.6557,
+    "f1": 0.6405,
+    "tp_calls_with_a_truth_key": 457,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/HG008T_ONT/SNV/eval_bed/pass_pon",
+    "calls": 1954,
+    "tp_call": 606,
+    "fp": 1348,
+    "tp_baseline": 606,
+    "fn": 91,
+    "precision": 0.3101,
+    "recall": 0.8694,
+    "f1": 0.4572,
+    "tp_calls_with_a_truth_key": 606,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/HG008T_ONT/SNV/eval_bed/pass_pon",
+    "calls": 1399,
+    "tp_call": 579,
+    "fp": 820,
+    "tp_baseline": 579,
+    "fn": 118,
+    "precision": 0.4139,
+    "recall": 0.8307,
+    "f1": 0.5525,
+    "tp_calls_with_a_truth_key": 579,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 74,
+   "TC": 3,
+   "TD": 14,
+   "TDC": 149,
+   "TP": 6,
+   "TPC": 8,
+   "TPD": 24,
+   "TPDC": 419,
+   "C": 25,
+   "D": 532,
+   "DC": 583,
+   "P": 36,
+   "PC": 4,
+   "PD": 25,
+   "PDC": 208
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "SNV|COLO829T_Illumina": {
+  "label": "COLO829T Illumina",
+  "truth": 2443,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/snv_newpipe_20261109/multicancer6_Illumina_SNV_newpipe/vcf_chr1_COLO829T_Illumina_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 2384,
+    "tp_call": 1848,
+    "fp": 536,
+    "tp_baseline": 1848,
+    "fn": 595,
+    "precision": 0.7752,
+    "recall": 0.7564,
+    "f1": 0.7657,
+    "tp_calls_with_a_truth_key": 1848,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/COLO829T_Illumina/SNV/eval_bed/pass_pon",
+    "calls": 4779,
+    "tp_call": 2039,
+    "fp": 2740,
+    "tp_baseline": 2039,
+    "fn": 404,
+    "precision": 0.4267,
+    "recall": 0.8346,
+    "f1": 0.5647,
+    "tp_calls_with_a_truth_key": 2039,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/COLO829T_Illumina/SNV/eval_bed/pass_pon",
+    "calls": 4335,
+    "tp_call": 1867,
+    "fp": 2468,
+    "tp_baseline": 1867,
+    "fn": 576,
+    "precision": 0.4307,
+    "recall": 0.7642,
+    "f1": 0.5509,
+    "tp_calls_with_a_truth_key": 1867,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 352,
+   "TC": 10,
+   "TD": 30,
+   "TDC": 203,
+   "TP": 17,
+   "TPC": 25,
+   "TPD": 177,
+   "TPDC": 1629,
+   "C": 1767,
+   "D": 2022,
+   "DC": 418,
+   "P": 202,
+   "PC": 34,
+   "PD": 51,
+   "PDC": 249
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "SNV|COLO829T_fiberseq": {
+  "label": "COLO829T Fiber-seq",
+  "truth": 2443,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/snv_newpipe_20261109/multicancer6_PacBio_SNV_newpipe/vcf_chr1_COLO829T_fiberseq_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 2117,
+    "tp_call": 1830,
+    "fp": 287,
+    "tp_baseline": 1830,
+    "fn": 613,
+    "precision": 0.8644,
+    "recall": 0.7491,
+    "f1": 0.8026,
+    "tp_calls_with_a_truth_key": 1830,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/COLO829T_fiberseq/SNV/eval_bed/pass_pon",
+    "calls": 1853,
+    "tp_call": 1357,
+    "fp": 496,
+    "tp_baseline": 1357,
+    "fn": 1086,
+    "precision": 0.7323,
+    "recall": 0.5555,
+    "f1": 0.6318,
+    "tp_calls_with_a_truth_key": 1357,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/COLO829T_fiberseq/SNV/eval_bed/pass_pon",
+    "calls": 2334,
+    "tp_call": 1819,
+    "fp": 515,
+    "tp_baseline": 1819,
+    "fn": 624,
+    "precision": 0.7793,
+    "recall": 0.7446,
+    "f1": 0.7616,
+    "tp_calls_with_a_truth_key": 1819,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 278,
+   "TC": 117,
+   "TD": 146,
+   "TDC": 72,
+   "TP": 62,
+   "TPC": 629,
+   "TPD": 138,
+   "TPDC": 1001,
+   "C": 246,
+   "D": 325,
+   "DC": 77,
+   "P": 73,
+   "PC": 120,
+   "PD": 22,
+   "PDC": 72
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "SNV|COLO829T_ONT": {
+  "label": "COLO829T ONT",
+  "truth": 2443,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/snv_newpipe_20261109/multicancer6_ONT_SNV_newpipe/vcf_chr1_COLO829T_ONT_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 2196,
+    "tp_call": 1729,
+    "fp": 467,
+    "tp_baseline": 1729,
+    "fn": 714,
+    "precision": 0.7873,
+    "recall": 0.7077,
+    "f1": 0.7454,
+    "tp_calls_with_a_truth_key": 1729,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/COLO829T_ONT/SNV/eval_bed/pass_pon",
+    "calls": 2915,
+    "tp_call": 1697,
+    "fp": 1218,
+    "tp_baseline": 1697,
+    "fn": 746,
+    "precision": 0.5822,
+    "recall": 0.6946,
+    "f1": 0.6334,
+    "tp_calls_with_a_truth_key": 1697,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/COLO829T_ONT/SNV/eval_bed/pass_pon",
+    "calls": 2233,
+    "tp_call": 1672,
+    "fp": 561,
+    "tp_baseline": 1672,
+    "fn": 771,
+    "precision": 0.7488,
+    "recall": 0.6844,
+    "f1": 0.7151,
+    "tp_calls_with_a_truth_key": 1672,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 436,
+   "TC": 19,
+   "TD": 98,
+   "TDC": 161,
+   "TP": 103,
+   "TPC": 188,
+   "TPD": 134,
+   "TPDC": 1304,
+   "C": 70,
+   "D": 741,
+   "DC": 228,
+   "P": 160,
+   "PC": 58,
+   "PD": 44,
+   "PDC": 205
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "SNV|HCC1395T_Illumina": {
+  "label": "HCC1395T Illumina",
+  "truth": 3440,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/snv_newpipe_20261109/multicancer6_Illumina_SNV_newpipe/vcf_chr1_HCC1395T_Illumina_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 3608,
+    "tp_call": 3113,
+    "fp": 495,
+    "tp_baseline": 3113,
+    "fn": 327,
+    "precision": 0.8628,
+    "recall": 0.9049,
+    "f1": 0.8834,
+    "tp_calls_with_a_truth_key": 3113,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/HCC1395T_Illumina/SNV/eval_bed/pass_pon",
+    "calls": 4083,
+    "tp_call": 3190,
+    "fp": 893,
+    "tp_baseline": 3190,
+    "fn": 250,
+    "precision": 0.7813,
+    "recall": 0.9273,
+    "f1": 0.8481,
+    "tp_calls_with_a_truth_key": 3190,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/HCC1395T_Illumina/SNV/eval_bed/pass_pon",
+    "calls": 3667,
+    "tp_call": 2956,
+    "fp": 711,
+    "tp_baseline": 2956,
+    "fn": 484,
+    "precision": 0.8061,
+    "recall": 0.8593,
+    "f1": 0.8319,
+    "tp_calls_with_a_truth_key": 2956,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 200,
+   "TC": 6,
+   "TD": 19,
+   "TDC": 102,
+   "TP": 7,
+   "TPC": 37,
+   "TPD": 258,
+   "TPDC": 2811,
+   "C": 58,
+   "D": 192,
+   "DC": 274,
+   "P": 44,
+   "PC": 24,
+   "PD": 72,
+   "PDC": 355
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "SNV|HCC1395T_PacBio": {
+  "label": "HCC1395T PacBio HiFi",
+  "truth": 3440,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/snv_newpipe_20261109/multicancer6_PacBio_SNV_newpipe/vcf_chr1_HCC1395T_PacBio_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 3363,
+    "tp_call": 2950,
+    "fp": 413,
+    "tp_baseline": 2950,
+    "fn": 490,
+    "precision": 0.8772,
+    "recall": 0.8576,
+    "f1": 0.8673,
+    "tp_calls_with_a_truth_key": 2950,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/HCC1395T_PacBio/SNV/eval_bed/pass_pon",
+    "calls": 4165,
+    "tp_call": 3190,
+    "fp": 975,
+    "tp_baseline": 3190,
+    "fn": 250,
+    "precision": 0.7659,
+    "recall": 0.9273,
+    "f1": 0.8389,
+    "tp_calls_with_a_truth_key": 3190,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/HCC1395T_PacBio/SNV/eval_bed/pass_pon",
+    "calls": 3512,
+    "tp_call": 2829,
+    "fp": 683,
+    "tp_baseline": 2829,
+    "fn": 611,
+    "precision": 0.8055,
+    "recall": 0.8224,
+    "f1": 0.8139,
+    "tp_calls_with_a_truth_key": 2829,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 193,
+   "TC": 11,
+   "TD": 133,
+   "TDC": 153,
+   "TP": 14,
+   "TPC": 32,
+   "TPD": 271,
+   "TPDC": 2633,
+   "C": 56,
+   "D": 322,
+   "DC": 278,
+   "P": 13,
+   "PC": 25,
+   "PD": 51,
+   "PDC": 324
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "SNV|HCC1395T_ONT": {
+  "label": "HCC1395T ONT",
+  "truth": 3440,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/snv_newpipe_20261109/multicancer6_ONT_SNV_newpipe/vcf_chr1_HCC1395T_ONT_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 3059,
+    "tp_call": 2326,
+    "fp": 733,
+    "tp_baseline": 2326,
+    "fn": 1114,
+    "precision": 0.7604,
+    "recall": 0.6762,
+    "f1": 0.7158,
+    "tp_calls_with_a_truth_key": 2326,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/HCC1395T_ONT/SNV/eval_bed/pass_pon",
+    "calls": 3488,
+    "tp_call": 2634,
+    "fp": 854,
+    "tp_baseline": 2634,
+    "fn": 806,
+    "precision": 0.7552,
+    "recall": 0.7657,
+    "f1": 0.7604,
+    "tp_calls_with_a_truth_key": 2634,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/HCC1395T_ONT/SNV/eval_bed/pass_pon",
+    "calls": 3174,
+    "tp_call": 2512,
+    "fp": 662,
+    "tp_baseline": 2512,
+    "fn": 928,
+    "precision": 0.7914,
+    "recall": 0.7302,
+    "f1": 0.7596,
+    "tp_calls_with_a_truth_key": 2512,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 739,
+   "TC": 7,
+   "TD": 119,
+   "TDC": 249,
+   "TP": 16,
+   "TPC": 44,
+   "TPD": 54,
+   "TPDC": 2212,
+   "C": 26,
+   "D": 229,
+   "DC": 298,
+   "P": 376,
+   "PC": 30,
+   "PD": 19,
+   "PDC": 308
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "INDEL|HG008T_Illumina": {
+  "label": "HG008T Illumina",
+  "truth": 587,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/release_s0_Illumina_INDEL/vcf_ppr8_chr1_HG008T_Illumina_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 173,
+    "tp_call": 65,
+    "fp": 108,
+    "tp_baseline": 65,
+    "fn": 522,
+    "precision": 0.3757,
+    "recall": 0.1107,
+    "f1": 0.1711,
+    "tp_calls_with_a_truth_key": 65,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/HG008T_Illumina/INDEL/eval_bed/pass_pon",
+    "calls": 211,
+    "tp_call": 83,
+    "fp": 128,
+    "tp_baseline": 83,
+    "fn": 504,
+    "precision": 0.3934,
+    "recall": 0.1414,
+    "f1": 0.208,
+    "tp_calls_with_a_truth_key": 83,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/HG008T_Illumina/INDEL/eval_bed/pass_pon",
+    "calls": 124,
+    "tp_call": 47,
+    "fp": 77,
+    "tp_baseline": 47,
+    "fn": 540,
+    "precision": 0.379,
+    "recall": 0.0801,
+    "f1": 0.1322,
+    "tp_calls_with_a_truth_key": 47,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 497,
+   "TC": 2,
+   "TD": 22,
+   "TDC": 1,
+   "TP": 5,
+   "TPC": 0,
+   "TPD": 16,
+   "TPDC": 44,
+   "C": 22,
+   "D": 59,
+   "DC": 12,
+   "P": 49,
+   "PC": 2,
+   "PD": 16,
+   "PDC": 41
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "INDEL|HG008T_PacBio": {
+  "label": "HG008T PacBio HiFi",
+  "truth": 587,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/release_s0_PacBio_INDEL/vcf_ppr8_chr1_HG008T_PacBio_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 201,
+    "tp_call": 94,
+    "fp": 107,
+    "tp_baseline": 94,
+    "fn": 493,
+    "precision": 0.4677,
+    "recall": 0.1601,
+    "f1": 0.2386,
+    "tp_calls_with_a_truth_key": 94,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/HG008T_PacBio/INDEL/eval_bed/pass_pon",
+    "calls": 91,
+    "tp_call": 18,
+    "fp": 73,
+    "tp_baseline": 18,
+    "fn": 569,
+    "precision": 0.1978,
+    "recall": 0.0307,
+    "f1": 0.0531,
+    "tp_calls_with_a_truth_key": 18,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/HG008T_PacBio/INDEL/eval_bed/pass_pon",
+    "calls": 98,
+    "tp_call": 44,
+    "fp": 54,
+    "tp_baseline": 44,
+    "fn": 543,
+    "precision": 0.449,
+    "recall": 0.075,
+    "f1": 0.1285,
+    "tp_calls_with_a_truth_key": 44,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 490,
+   "TC": 2,
+   "TD": 1,
+   "TDC": 0,
+   "TP": 46,
+   "TPC": 31,
+   "TPD": 6,
+   "TPDC": 11,
+   "C": 11,
+   "D": 59,
+   "DC": 3,
+   "P": 61,
+   "PC": 35,
+   "PD": 6,
+   "PDC": 5
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "INDEL|HG008T_ONT": {
+  "label": "HG008T ONT",
+  "truth": 587,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/release_s0_ONT_INDEL/vcf_pp_chr1_HG008T_ONT_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 90,
+    "tp_call": 47,
+    "fp": 43,
+    "tp_baseline": 47,
+    "fn": 540,
+    "precision": 0.5222,
+    "recall": 0.0801,
+    "f1": 0.1388,
+    "tp_calls_with_a_truth_key": 47,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/HG008T_ONT/INDEL/eval_bed/pass_pon",
+    "calls": 64,
+    "tp_call": 11,
+    "fp": 53,
+    "tp_baseline": 11,
+    "fn": 576,
+    "precision": 0.1719,
+    "recall": 0.0187,
+    "f1": 0.0338,
+    "tp_calls_with_a_truth_key": 11,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/HG008T_ONT/INDEL/eval_bed/pass_pon",
+    "calls": 107,
+    "tp_call": 44,
+    "fp": 63,
+    "tp_baseline": 44,
+    "fn": 543,
+    "precision": 0.4112,
+    "recall": 0.075,
+    "f1": 0.1268,
+    "tp_calls_with_a_truth_key": 44,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 529,
+   "TC": 9,
+   "TD": 2,
+   "TDC": 0,
+   "TP": 11,
+   "TPC": 27,
+   "TPD": 1,
+   "TPDC": 8,
+   "C": 34,
+   "D": 40,
+   "DC": 8,
+   "P": 19,
+   "PC": 19,
+   "PD": 3,
+   "PDC": 2
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "INDEL|COLO829T_Illumina": {
+  "label": "COLO829T Illumina",
+  "truth": 131,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/release_s0_Illumina_INDEL/vcf_ppr8_chr1_COLO829T_Illumina_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 65,
+    "tp_call": 17,
+    "fp": 48,
+    "tp_baseline": 17,
+    "fn": 114,
+    "precision": 0.2615,
+    "recall": 0.1298,
+    "f1": 0.1735,
+    "tp_calls_with_a_truth_key": 17,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/COLO829T_Illumina/INDEL/eval_bed/pass_pon",
+    "calls": 121,
+    "tp_call": 24,
+    "fp": 97,
+    "tp_baseline": 24,
+    "fn": 107,
+    "precision": 0.1983,
+    "recall": 0.1832,
+    "f1": 0.1905,
+    "tp_calls_with_a_truth_key": 24,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/COLO829T_Illumina/INDEL/eval_bed/pass_pon",
+    "calls": 180,
+    "tp_call": 19,
+    "fp": 161,
+    "tp_baseline": 19,
+    "fn": 112,
+    "precision": 0.1056,
+    "recall": 0.145,
+    "f1": 0.1222,
+    "tp_calls_with_a_truth_key": 19,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 103,
+   "TC": 3,
+   "TD": 6,
+   "TDC": 2,
+   "TP": 0,
+   "TPC": 1,
+   "TPD": 3,
+   "TPDC": 13,
+   "C": 124,
+   "D": 63,
+   "DC": 15,
+   "P": 24,
+   "PC": 5,
+   "PD": 2,
+   "PDC": 17
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "INDEL|COLO829T_fiberseq": {
+  "label": "COLO829T Fiber-seq",
+  "truth": 131,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/release_s0_PacBio_INDEL/vcf_ppr8_chr1_COLO829T_fiberseq_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 40,
+    "tp_call": 14,
+    "fp": 26,
+    "tp_baseline": 14,
+    "fn": 117,
+    "precision": 0.35,
+    "recall": 0.1069,
+    "f1": 0.1637,
+    "tp_calls_with_a_truth_key": 14,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/COLO829T_fiberseq/INDEL/eval_bed/pass_pon",
+    "calls": 35,
+    "tp_call": 11,
+    "fp": 24,
+    "tp_baseline": 11,
+    "fn": 120,
+    "precision": 0.3143,
+    "recall": 0.084,
+    "f1": 0.1325,
+    "tp_calls_with_a_truth_key": 11,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/COLO829T_fiberseq/INDEL/eval_bed/pass_pon",
+    "calls": 46,
+    "tp_call": 14,
+    "fp": 32,
+    "tp_baseline": 14,
+    "fn": 117,
+    "precision": 0.3043,
+    "recall": 0.1069,
+    "f1": 0.1582,
+    "tp_calls_with_a_truth_key": 14,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 110,
+   "TC": 3,
+   "TD": 3,
+   "TDC": 1,
+   "TP": 2,
+   "TPC": 5,
+   "TPD": 2,
+   "TPDC": 5,
+   "C": 23,
+   "D": 24,
+   "DC": 0,
+   "P": 17,
+   "PC": 9,
+   "PD": 0,
+   "PDC": 0
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "INDEL|COLO829T_ONT": {
+  "label": "COLO829T ONT",
+  "truth": 131,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/release_s0_ONT_INDEL/vcf_pp_chr1_COLO829T_ONT_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 56,
+    "tp_call": 11,
+    "fp": 45,
+    "tp_baseline": 11,
+    "fn": 120,
+    "precision": 0.1964,
+    "recall": 0.084,
+    "f1": 0.1176,
+    "tp_calls_with_a_truth_key": 11,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/COLO829T_ONT/INDEL/eval_bed/pass_pon",
+    "calls": 63,
+    "tp_call": 2,
+    "fp": 61,
+    "tp_baseline": 2,
+    "fn": 129,
+    "precision": 0.0317,
+    "recall": 0.0153,
+    "f1": 0.0206,
+    "tp_calls_with_a_truth_key": 2,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/COLO829T_ONT/INDEL/eval_bed/pass_pon",
+    "calls": 101,
+    "tp_call": 12,
+    "fp": 89,
+    "tp_baseline": 12,
+    "fn": 119,
+    "precision": 0.1188,
+    "recall": 0.0916,
+    "f1": 0.1034,
+    "tp_calls_with_a_truth_key": 12,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 117,
+   "TC": 3,
+   "TD": 0,
+   "TDC": 0,
+   "TP": 2,
+   "TPC": 7,
+   "TPD": 0,
+   "TPDC": 2,
+   "C": 77,
+   "D": 58,
+   "DC": 2,
+   "P": 34,
+   "PC": 10,
+   "PD": 1,
+   "PDC": 0
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "INDEL|HCC1395T_Illumina": {
+  "label": "HCC1395T Illumina",
+  "truth": 133,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/release_s0_Illumina_INDEL/vcf_ppr8_chr1_HCC1395T_Illumina_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 188,
+    "tp_call": 99,
+    "fp": 89,
+    "tp_baseline": 99,
+    "fn": 34,
+    "precision": 0.5266,
+    "recall": 0.7444,
+    "f1": 0.6168,
+    "tp_calls_with_a_truth_key": 99,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/HCC1395T_Illumina/INDEL/eval_bed/pass_pon",
+    "calls": 204,
+    "tp_call": 102,
+    "fp": 102,
+    "tp_baseline": 102,
+    "fn": 31,
+    "precision": 0.5,
+    "recall": 0.7669,
+    "f1": 0.6053,
+    "tp_calls_with_a_truth_key": 102,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/HCC1395T_Illumina/INDEL/eval_bed/pass_pon",
+    "calls": 154,
+    "tp_call": 92,
+    "fp": 62,
+    "tp_baseline": 92,
+    "fn": 41,
+    "precision": 0.5974,
+    "recall": 0.6917,
+    "f1": 0.6411,
+    "tp_calls_with_a_truth_key": 92,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 23,
+   "TC": 2,
+   "TD": 7,
+   "TDC": 2,
+   "TP": 0,
+   "TPC": 6,
+   "TPD": 11,
+   "TPDC": 82,
+   "C": 11,
+   "D": 54,
+   "DC": 4,
+   "P": 32,
+   "PC": 13,
+   "PD": 10,
+   "PDC": 34
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "INDEL|HCC1395T_PacBio": {
+  "label": "HCC1395T PacBio HiFi",
+  "truth": 133,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/release_s0_PacBio_INDEL/vcf_ppr8_chr1_HCC1395T_PacBio_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 174,
+    "tp_call": 91,
+    "fp": 83,
+    "tp_baseline": 91,
+    "fn": 42,
+    "precision": 0.523,
+    "recall": 0.6842,
+    "f1": 0.5928,
+    "tp_calls_with_a_truth_key": 91,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/HCC1395T_PacBio/INDEL/eval_bed/pass_pon",
+    "calls": 135,
+    "tp_call": 82,
+    "fp": 53,
+    "tp_baseline": 82,
+    "fn": 51,
+    "precision": 0.6074,
+    "recall": 0.6165,
+    "f1": 0.6119,
+    "tp_calls_with_a_truth_key": 82,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/HCC1395T_PacBio/INDEL/eval_bed/pass_pon",
+    "calls": 111,
+    "tp_call": 69,
+    "fp": 42,
+    "tp_baseline": 69,
+    "fn": 64,
+    "precision": 0.6216,
+    "recall": 0.5188,
+    "f1": 0.5656,
+    "tp_calls_with_a_truth_key": 69,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 38,
+   "TC": 1,
+   "TD": 2,
+   "TDC": 1,
+   "TP": 7,
+   "TPC": 5,
+   "TPD": 17,
+   "TPDC": 62,
+   "C": 6,
+   "D": 25,
+   "DC": 1,
+   "P": 34,
+   "PC": 22,
+   "PD": 14,
+   "PDC": 13
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ },
+ "INDEL|HCC1395T_ONT": {
+  "label": "HCC1395T ONT",
+  "truth": 133,
+  "callers": {
+   "Pansoma": {
+    "dir": "/scratch/jshen/data/pansoma_net_v2_runs/release_s0_ONT_INDEL/vcf_pp_chr1_HCC1395T_ONT_d46/eval_bed/vcfeval/pon_calls",
+    "calls": 163,
+    "tp_call": 80,
+    "fp": 83,
+    "tp_baseline": 80,
+    "fn": 53,
+    "precision": 0.4908,
+    "recall": 0.6015,
+    "f1": 0.5405,
+    "tp_calls_with_a_truth_key": 80,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "DeepSomatic-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/deepsomatic/HCC1395T_ONT/INDEL/eval_bed/pass_pon",
+    "calls": 139,
+    "tp_call": 64,
+    "fp": 75,
+    "tp_baseline": 64,
+    "fn": 69,
+    "precision": 0.4604,
+    "recall": 0.4812,
+    "f1": 0.4706,
+    "tp_calls_with_a_truth_key": 64,
+    "fp_calls_with_a_truth_key": 0
+   },
+   "ClairS-TO": {
+    "dir": "/scratch/jshen/data/reviewer_experiments_20261013/E8_comparators/score/clairs_to/HCC1395T_ONT/INDEL/eval_bed/pass_pon",
+    "calls": 127,
+    "tp_call": 74,
+    "fp": 53,
+    "tp_baseline": 74,
+    "fn": 59,
+    "precision": 0.5827,
+    "recall": 0.5564,
+    "f1": 0.5692,
+    "tp_calls_with_a_truth_key": 74,
+    "fp_calls_with_a_truth_key": 0
+   }
+  },
+  "regions": {
+   "T": 46,
+   "TC": 4,
+   "TD": 1,
+   "TDC": 2,
+   "TP": 3,
+   "TPC": 16,
+   "TPD": 9,
+   "TPDC": 52,
+   "C": 17,
+   "D": 52,
+   "DC": 2,
+   "P": 44,
+   "PC": 18,
+   "PD": 5,
+   "PDC": 16
+  },
+  "fp_key_tp_in_another_caller": {
+   "Pansoma": 0,
+   "DeepSomatic-TO": 0,
+   "ClairS-TO": 0
+  }
+ }
+}

@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="126pt" viewBox="0 0 468 126" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T21:29:53.843915</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 126 
+L 468 126 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 109.278 38.476667 
+L 167.31 38.476667 
+L 167.31 24.103333 
+L 109.278 24.103333 
+z
+" clip-path="url(#p16a56e6824)" style="fill: #dfe7f3; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 312.39 38.476667 
+L 370.422 38.476667 
+L 370.422 24.103333 
+L 312.39 24.103333 
+z
+" clip-path="url(#p16a56e6824)" style="fill: #dfe7f3; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 169.306798 31.29 
+Q 239.846275 31.29 309.603128 31.29 
+" clip-path="url(#p16a56e6824)" style="fill: none; stroke: #3b6fb6; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 307.203128 30.09 
+L 309.603128 31.29 
+L 307.203128 32.49 
+z
+" clip-path="url(#p16a56e6824)" style="fill: #3b6fb6; stroke: #3b6fb6; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 170.937 76.206667 
+L 308.763 76.206667 
+L 308.763 61.833333 
+L 170.937 61.833333 
+z
+" clip-path="url(#p16a56e6824)" style="fill: #f1f1f1; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 229.371045 76.206667 
+L 246.085141 76.206667 
+L 246.085141 61.833333 
+L 229.371045 61.833333 
+z
+" clip-path="url(#p16a56e6824)" style="fill: #fbd9a5; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 139.854026 39.730276 
+Q 154.615783 51.592561 168.76748 62.964613 
+" clip-path="url(#p16a56e6824)" style="fill: none; stroke: #222222; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 167.648344 60.525856 
+L 168.76748 62.964613 
+L 166.144993 62.396667 
+z
+" clip-path="url(#p16a56e6824)" style="fill: #222222; stroke: #222222; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 310.323026 63.454391 
+Q 325.084783 51.592106 339.23648 40.220054 
+" clip-path="url(#p16a56e6824)" style="fill: none; stroke: #222222; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 336.613993 40.787999 
+L 339.23648 40.220054 
+L 338.117344 42.658811 
+z
+" clip-path="url(#p16a56e6824)" style="fill: #222222; stroke: #222222; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 244.452905 79.081333 
+L 244.452905 58.958667 
+" clip-path="url(#p16a56e6824)" style="fill: none; stroke: #b2182b; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font: 700 6px 'DejaVu Sans'; text-anchor: start" x="58.5" y="32.945625" transform="rotate(-0 58.5 32.945625)">GRCh38 path</text>
+   </g>
+   <g id="text_2">
+    <text style="font: 5.4px 'DejaVu Sans'; text-anchor: middle" x="138.294" y="32.780062" transform="rotate(-0 138.294 32.780062)">node 4379444</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #666666; font: 4.8px 'DejaVu Sans'; text-anchor: middle" x="138.294" y="21.308417" transform="rotate(-0 138.294 21.308417)">chr1:87,046,710-87,046,755</text>
+   </g>
+   <g id="text_4">
+    <text style="font: 5.4px 'DejaVu Sans'; text-anchor: middle" x="341.406" y="32.780062" transform="rotate(-0 341.406 32.780062)">node 4379564</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #666666; font: 4.8px 'DejaVu Sans'; text-anchor: middle" x="341.406" y="21.308417" transform="rotate(-0 341.406 21.308417)">chr1:87,046,756-87,046,757</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #3b6fb6; font: 4.8px 'DejaVu Sans'; text-anchor: middle" x="239.85" y="27.417083" transform="rotate(-0 239.85 27.417083)">direct edge: GRCh38 only (1 of 464 haplotypes)</text>
+   </g>
+   <g id="text_7">
+    <text style="font: 700 6px 'DejaVu Sans'; text-anchor: start" x="58.5" y="70.675625" transform="rotate(-0 58.5 70.675625)">Graph branch</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #222222; font: 4.8px 'DejaVu Sans'; text-anchor: middle" x="239.85" y="56.523083" transform="rotate(-0 239.85 56.523083)">2,111 bp absent from GRCh38, carried by 463 of 464 haplotypes</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #b2182b; font: 4.8px 'DejaVu Sans'" transform="translate(209.259968 83.44725)">node 4379492 (256 bp)</text>
+    <text style="fill: #b2182b; font: 4.8px 'DejaVu Sans'" transform="translate(202.805093 88.639837)">offset 231: G&gt;A in the tumor</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="170.937" y="104.190302" transform="rotate(-0 170.937 104.190302)">A</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="170.937" y="110.645021" transform="rotate(-0 170.937 110.645021)">·</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="174.31011" y="104.190302" transform="rotate(-0 174.31011 104.190302)">A</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="174.31011" y="110.645021" transform="rotate(-0 174.31011 110.645021)">·</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="177.68322" y="104.190302" transform="rotate(-0 177.68322 104.190302)">G</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="177.68322" y="110.645021" transform="rotate(-0 177.68322 110.645021)">·</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="181.05633" y="104.190302" transform="rotate(-0 181.05633 104.190302)">T</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="181.05633" y="110.645021" transform="rotate(-0 181.05633 110.645021)">·</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="184.42944" y="104.190302" transform="rotate(-0 184.42944 104.190302)">C</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="184.42944" y="110.645021" transform="rotate(-0 184.42944 110.645021)">·</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="187.80255" y="104.190302" transform="rotate(-0 187.80255 104.190302)">C</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="187.80255" y="110.645021" transform="rotate(-0 187.80255 110.645021)">·</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="191.17566" y="104.190302" transform="rotate(-0 191.17566 104.190302)">C</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="191.17566" y="110.645021" transform="rotate(-0 191.17566 110.645021)">·</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="194.54877" y="104.190302" transform="rotate(-0 194.54877 104.190302)">T</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="194.54877" y="110.645021" transform="rotate(-0 194.54877 110.645021)">·</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="197.92188" y="104.190302" transform="rotate(-0 197.92188 104.190302)">G</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="197.92188" y="110.645021" transform="rotate(-0 197.92188 110.645021)">·</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="201.29499" y="104.190302" transform="rotate(-0 201.29499 104.190302)">T</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="201.29499" y="110.645021" transform="rotate(-0 201.29499 110.645021)">·</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="204.6681" y="104.190302" transform="rotate(-0 204.6681 104.190302)">T</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="204.6681" y="110.645021" transform="rotate(-0 204.6681 110.645021)">·</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="208.04121" y="104.190302" transform="rotate(-0 208.04121 104.190302)">T</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="208.04121" y="110.645021" transform="rotate(-0 208.04121 110.645021)">·</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="211.41432" y="104.190302" transform="rotate(-0 211.41432 104.190302)">T</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="211.41432" y="110.645021" transform="rotate(-0 211.41432 110.645021)">·</text>
+   </g>
+   <g id="text_36">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="214.78743" y="104.190302" transform="rotate(-0 214.78743 104.190302)">A</text>
+   </g>
+   <g id="text_37">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="214.78743" y="110.645021" transform="rotate(-0 214.78743 110.645021)">·</text>
+   </g>
+   <g id="text_38">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="218.16054" y="104.190302" transform="rotate(-0 218.16054 104.190302)">T</text>
+   </g>
+   <g id="text_39">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="218.16054" y="110.645021" transform="rotate(-0 218.16054 110.645021)">·</text>
+   </g>
+   <g id="text_40">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="221.53365" y="104.190302" transform="rotate(-0 221.53365 104.190302)">T</text>
+   </g>
+   <g id="text_41">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="221.53365" y="110.645021" transform="rotate(-0 221.53365 110.645021)">·</text>
+   </g>
+   <g id="text_42">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="224.90676" y="104.190302" transform="rotate(-0 224.90676 104.190302)">A</text>
+   </g>
+   <g id="text_43">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="224.90676" y="110.645021" transform="rotate(-0 224.90676 110.645021)">·</text>
+   </g>
+   <g id="text_44">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="228.27987" y="104.190302" transform="rotate(-0 228.27987 104.190302)">G</text>
+   </g>
+   <g id="text_45">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="228.27987" y="110.645021" transform="rotate(-0 228.27987 110.645021)">·</text>
+   </g>
+   <g id="text_46">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="231.65298" y="104.190302" transform="rotate(-0 231.65298 104.190302)">T</text>
+   </g>
+   <g id="text_47">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="231.65298" y="110.645021" transform="rotate(-0 231.65298 110.645021)">·</text>
+   </g>
+   <g id="text_48">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="235.02609" y="104.190302" transform="rotate(-0 235.02609 104.190302)">T</text>
+   </g>
+   <g id="text_49">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="235.02609" y="110.645021" transform="rotate(-0 235.02609 110.645021)">·</text>
+   </g>
+   <g id="text_50">
+    <text style="fill: #d1710a; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="238.3992" y="104.177021" transform="rotate(-0 238.3992 104.177021)">G</text>
+   </g>
+   <g id="text_51">
+    <text style="fill: #1a9641; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="238.3992" y="110.645021" transform="rotate(-0 238.3992 110.645021)">A</text>
+   </g>
+   <g id="text_52">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="241.77231" y="104.190302" transform="rotate(-0 241.77231 104.190302)">A</text>
+   </g>
+   <g id="text_53">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="241.77231" y="110.645021" transform="rotate(-0 241.77231 110.645021)">·</text>
+   </g>
+   <g id="text_54">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="245.14542" y="104.190302" transform="rotate(-0 245.14542 104.190302)">T</text>
+   </g>
+   <g id="text_55">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="245.14542" y="110.645021" transform="rotate(-0 245.14542 110.645021)">·</text>
+   </g>
+   <g id="text_56">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="248.51853" y="104.190302" transform="rotate(-0 248.51853 104.190302)">A</text>
+   </g>
+   <g id="text_57">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="248.51853" y="110.645021" transform="rotate(-0 248.51853 110.645021)">·</text>
+   </g>
+   <g id="text_58">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="251.89164" y="104.190302" transform="rotate(-0 251.89164 104.190302)">C</text>
+   </g>
+   <g id="text_59">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="251.89164" y="110.645021" transform="rotate(-0 251.89164 110.645021)">·</text>
+   </g>
+   <g id="text_60">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="255.26475" y="104.190302" transform="rotate(-0 255.26475 104.190302)">A</text>
+   </g>
+   <g id="text_61">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="255.26475" y="110.645021" transform="rotate(-0 255.26475 110.645021)">·</text>
+   </g>
+   <g id="text_62">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="258.63786" y="104.190302" transform="rotate(-0 258.63786 104.190302)">T</text>
+   </g>
+   <g id="text_63">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="258.63786" y="110.645021" transform="rotate(-0 258.63786 110.645021)">·</text>
+   </g>
+   <g id="text_64">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="262.01097" y="104.190302" transform="rotate(-0 262.01097 104.190302)">G</text>
+   </g>
+   <g id="text_65">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="262.01097" y="110.645021" transform="rotate(-0 262.01097 110.645021)">·</text>
+   </g>
+   <g id="text_66">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="265.38408" y="104.190302" transform="rotate(-0 265.38408 104.190302)">T</text>
+   </g>
+   <g id="text_67">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="265.38408" y="110.645021" transform="rotate(-0 265.38408 110.645021)">·</text>
+   </g>
+   <g id="text_68">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="268.75719" y="104.190302" transform="rotate(-0 268.75719 104.190302)">A</text>
+   </g>
+   <g id="text_69">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="268.75719" y="110.645021" transform="rotate(-0 268.75719 110.645021)">·</text>
+   </g>
+   <g id="text_70">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="272.1303" y="104.190302" transform="rotate(-0 272.1303 104.190302)">G</text>
+   </g>
+   <g id="text_71">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="272.1303" y="110.645021" transform="rotate(-0 272.1303 110.645021)">·</text>
+   </g>
+   <g id="text_72">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="275.50341" y="104.190302" transform="rotate(-0 275.50341 104.190302)">A</text>
+   </g>
+   <g id="text_73">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="275.50341" y="110.645021" transform="rotate(-0 275.50341 110.645021)">·</text>
+   </g>
+   <g id="text_74">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="278.87652" y="104.190302" transform="rotate(-0 278.87652 104.190302)">A</text>
+   </g>
+   <g id="text_75">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="278.87652" y="110.645021" transform="rotate(-0 278.87652 110.645021)">·</text>
+   </g>
+   <g id="text_76">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="282.24963" y="104.190302" transform="rotate(-0 282.24963 104.190302)">A</text>
+   </g>
+   <g id="text_77">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="282.24963" y="110.645021" transform="rotate(-0 282.24963 110.645021)">·</text>
+   </g>
+   <g id="text_78">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="285.62274" y="104.190302" transform="rotate(-0 285.62274 104.190302)">T</text>
+   </g>
+   <g id="text_79">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="285.62274" y="110.645021" transform="rotate(-0 285.62274 110.645021)">·</text>
+   </g>
+   <g id="text_80">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="288.99585" y="104.190302" transform="rotate(-0 288.99585 104.190302)">T</text>
+   </g>
+   <g id="text_81">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="288.99585" y="110.645021" transform="rotate(-0 288.99585 110.645021)">·</text>
+   </g>
+   <g id="text_82">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="292.36896" y="104.190302" transform="rotate(-0 292.36896 104.190302)">A</text>
+   </g>
+   <g id="text_83">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="292.36896" y="110.645021" transform="rotate(-0 292.36896 110.645021)">·</text>
+   </g>
+   <g id="text_84">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="295.74207" y="104.190302" transform="rotate(-0 295.74207 104.190302)">T</text>
+   </g>
+   <g id="text_85">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="295.74207" y="110.645021" transform="rotate(-0 295.74207 110.645021)">·</text>
+   </g>
+   <g id="text_86">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="299.11518" y="104.190302" transform="rotate(-0 299.11518 104.190302)">A</text>
+   </g>
+   <g id="text_87">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="299.11518" y="110.645021" transform="rotate(-0 299.11518 110.645021)">·</text>
+   </g>
+   <g id="text_88">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="302.48829" y="104.190302" transform="rotate(-0 302.48829 104.190302)">C</text>
+   </g>
+   <g id="text_89">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="302.48829" y="110.645021" transform="rotate(-0 302.48829 110.645021)">·</text>
+   </g>
+   <g id="text_90">
+    <text style="fill: #222222; font: 5px 'DejaVu Sans Mono'; text-anchor: middle" x="305.8614" y="104.190302" transform="rotate(-0 305.8614 104.190302)">C</text>
+   </g>
+   <g id="text_91">
+    <text style="fill: #aaaaaa; font: 700 5px 'DejaVu Sans Mono'; text-anchor: middle" x="305.8614" y="110.645021" transform="rotate(-0 305.8614 110.645021)">·</text>
+   </g>
+   <g id="text_92">
+    <text style="fill: #666666; font: 4.8px 'DejaVu Sans'; text-anchor: end" x="167.31" y="104.121833" transform="rotate(-0 167.31 104.121833)">graph / matched-normal haplotype</text>
+   </g>
+   <g id="text_93">
+    <text style="fill: #666666; font: 4.8px 'DejaVu Sans'; text-anchor: end" x="167.31" y="110.589833" transform="rotate(-0 167.31 110.589833)">tumor reads (ALT)</text>
+   </g>
+   <g id="text_94">
+    <text style="fill: #666666; font: 4.8px 'DejaVu Sans'; text-anchor: start" x="314.2035" y="107.355833" transform="rotate(-0 314.2035 107.355833)">CHM13 chr1:86,888,483</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p16a56e6824">
+   <rect x="58.5" y="15.12" width="362.7" height="97.02"/>
+  </clipPath>
+ </defs>
+</svg>

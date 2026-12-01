@@ -1,0 +1,22 @@
+tumor	set	n	cosine_to_truth	cosine_to_normal_germline	uv_type_ct_share
+HG008T	Illumina	77	0.599	0.626	0.221
+HG008T	PacBio HiFi	143	0.641	0.699	0.210
+HG008T	ONT	90	0.630	0.516	0.178
+HG008T	union of three platforms	283	0.707	0.725	0.198
+HG008T	sum of three platforms	310	0.705	0.704	0.203
+HG008T	reference: chr1 somatic truth	697	1.000	0.585	0.288
+HG008T	reference: matched-normal germline	296786	0.585	1.000	0.158
+COLO829T	Illumina	110	0.722	0.549	0.345
+COLO829T	Fiber-seq	79	0.517	0.562	0.316
+COLO829T	ONT	111	0.597	0.457	0.297
+COLO829T	union of three platforms	265	0.678	0.619	0.321
+COLO829T	sum of three platforms	300	0.684	0.574	0.320
+COLO829T	reference: chr1 somatic truth	2443	1.000	0.428	0.585
+COLO829T	reference: matched-normal germline	298057	0.428	1.000	0.158
+HCC1395T	Illumina	76	0.460	0.559	0.237
+HCC1395T	PacBio HiFi	106	0.484	0.531	0.264
+HCC1395T	ONT	143	0.427	0.678	0.259
+HCC1395T	union of three platforms	284	0.495	0.689	0.250
+HCC1395T	sum of three platforms	325	0.504	0.665	0.255
+HCC1395T	reference: chr1 somatic truth	3440	1.000	0.524	0.246
+HCC1395T	reference: matched-normal germline	273569	0.524	1.000	0.159
