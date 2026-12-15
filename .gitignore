@@ -10,9 +10,8 @@ env/
 *.conda
 
 # Generated data and large artifacts
-data/raw/
-data/interim/
-data/processed/
+/example/data/
+/tensor_figures/
 *.dat
 *.idx
 *.npy
@@ -32,7 +31,7 @@ data/processed/
 *.vg
 *.pth
 
-# Logs and cluster output
+# Logs
 *.out
 *.err
 logs/
@@ -41,7 +40,10 @@ logs/
 .DS_Store
 .idea/
 
-
 # Build outputs
 build/
 *.so
+
+# Indexed GAM inputs and generated query indexes
+*.gam
+*.gai

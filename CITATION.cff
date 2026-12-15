@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use Pansoma, please cite the preprint below."
+title: "Pansoma"
+version: 2.0.0
+date-released: 2026-12-15
+license: MIT
+repository-code: "https://github.com/Jiawei-Shen/Pansoma"
+doi: 10.5281/zenodo.21483621
+authors:
+  - family-names: Shen
+    given-names: Jiawei
+    orcid: "https://orcid.org/0009-0005-5097-7754"
+  - family-names: Fu
+    given-names: Qichen
+    orcid: "https://orcid.org/0000-0003-3291-3157"
+  - family-names: Macias-Velasco
+    given-names: Juan F.
+    orcid: "https://orcid.org/0000-0003-2827-4647"
+  - family-names: Li
+    given-names: Daofeng
+    orcid: "https://orcid.org/0000-0001-7492-3703"
+  - family-names: Wang
+    given-names: Ting
+    orcid: "https://orcid.org/0000-0002-6800-242X"
+preferred-citation:
+  type: article
+  title: "Pansoma, a machine learning tool for identifying somatic variants using pangenome graphs"
+  authors:
+    - family-names: Shen
+      given-names: Jiawei
+    - family-names: Fu
+      given-names: Qichen
+    - family-names: Macias
+      given-names: Juan F.
+    - name: "Human Pangenome Reference Consortium"
+    - family-names: Li
+      given-names: Daofeng
+    - family-names: Wang
+      given-names: Ting
+  journal: "bioRxiv"
+  year: 2026
+  doi: 10.64898/2026.05.27.726245

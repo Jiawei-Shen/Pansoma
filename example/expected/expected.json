@@ -1,0 +1,463 @@
+{
+ "SNV": {
+  "tensors": {
+   "count": 1153,
+   "shards": {
+    "chr1_shard_00000_data.npy": "68285e306b7ca864fa8b64a6e2456863b2533e83a7b4e9f6333093554c76102c"
+   },
+   "candidate_ids_sha256": "c21962a2aaf5bb91bcf0d80d2323c3a8effa3ebd5fe8ec4d60c5e9d094a903dc"
+  },
+  "calls": {
+   "threshold": 0.7630133032798767,
+   "records": [
+    {
+     "chrom": "chr1",
+     "pos": 242525253,
+     "id": "11429486:133:SNP:C>T",
+     "ref": "C",
+     "alt": "T",
+     "filter": "PASS",
+     "p_somatic": 0.94978
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242528270,
+     "id": "11429648:104:SNP:G>C",
+     "ref": "G",
+     "alt": "C",
+     "filter": "PASS",
+     "p_somatic": 0.98068
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242529195,
+     "id": "11429668:65:SNP:G>T",
+     "ref": "G",
+     "alt": "T",
+     "filter": "PASS",
+     "p_somatic": 0.97787
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242529453,
+     "id": "11429671:147:SNP:G>A",
+     "ref": "G",
+     "alt": "A",
+     "filter": "PASS",
+     "p_somatic": 0.97812
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242529626,
+     "id": "11429677:82:SNP:G>A",
+     "ref": "G",
+     "alt": "A",
+     "filter": "PASS",
+     "p_somatic": 0.98963
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242529670,
+     "id": "11429680:10:SNP:G>A",
+     "ref": "G",
+     "alt": "A",
+     "filter": "PASS",
+     "p_somatic": 0.78501
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242529704,
+     "id": "11429683:12:SNP:G>T",
+     "ref": "G",
+     "alt": "T",
+     "filter": "PASS",
+     "p_somatic": 0.95284
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242531138,
+     "id": "11429774:26:SNP:G>A",
+     "ref": "G",
+     "alt": "A",
+     "filter": "PASS",
+     "p_somatic": 0.9802
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242532253,
+     "id": "11429798:45:SNP:G>C",
+     "ref": "G",
+     "alt": "C",
+     "filter": "PASS",
+     "p_somatic": 0.98227
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242532768,
+     "id": "11429819:85:SNP:G>A",
+     "ref": "G",
+     "alt": "A",
+     "filter": "PASS",
+     "p_somatic": 0.98322
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242532787,
+     "id": "11429819:104:SNP:G>T",
+     "ref": "G",
+     "alt": "T",
+     "filter": "PASS",
+     "p_somatic": 0.95687
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242562247,
+     "id": "11431128:0:SNP:A>T",
+     "ref": "A",
+     "alt": "T",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.05217
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242632982,
+     "id": "11433712:62:SNP:T>C",
+     "ref": "T",
+     "alt": "C",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.08605
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242658715,
+     "id": "11434899:0:SNP:G>A",
+     "ref": "G",
+     "alt": "A",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.04156
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242664531,
+     "id": "11435173:26:SNP:G>T",
+     "ref": "G",
+     "alt": "T",
+     "filter": "PASS",
+     "p_somatic": 0.96424
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242680268,
+     "id": "11435895:8:SNP:G>A",
+     "ref": "G",
+     "alt": "A",
+     "filter": "LowQual",
+     "p_somatic": 0.10788
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242730723,
+     "id": "11438613:39:SNP:T>C",
+     "ref": "T",
+     "alt": "C",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.03482
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242738038,
+     "id": "11438972:13:SNP:A>G",
+     "ref": "A",
+     "alt": "G",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.01172
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242805096,
+     "id": "11442050:5:SNP:A>G",
+     "ref": "A",
+     "alt": "G",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.05216
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242833614,
+     "id": "11443481:98:SNP:C>G",
+     "ref": "C",
+     "alt": "G",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.06317
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242865397,
+     "id": "11444849:0:SNP:T>A",
+     "ref": "T",
+     "alt": "A",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.02878
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242956877,
+     "id": "11450917:0:SNP:C>T",
+     "ref": "C",
+     "alt": "T",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.0214
+    }
+   ],
+   "filters": {
+    "LowQual": 1,
+    "LowQual;PanelOfNormals": 9,
+    "PASS": 12
+   }
+  }
+ },
+ "INDEL": {
+  "tensors": {
+   "count": 55,
+   "shards": {
+    "chr1_shard_00000_data.npy": "deb63e949b0a10c5a2d1c5064ad08be767857051a51a29169f7c2fbeba00a636"
+   },
+   "candidate_ids_sha256": "ae83de8693c1e18e4c4e96d29c6306d213cef308330c4461634eac98996738a1"
+  },
+  "calls": {
+   "threshold": 0.38437458872795105,
+   "records": [
+    {
+     "chrom": "chr1",
+     "pos": 242516270,
+     "id": "11429075:1:DEL:TATATATATACATATTC>@11429076+11429078+11429079",
+     "ref": "ATATATATATACATATTC",
+     "alt": "A",
+     "filter": "PASS",
+     "p_somatic": 0.50781
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242516272,
+     "id": "11429075:3:DEL:TATATATACATATTC>@11429076+11429078+11429079",
+     "ref": "ATATATATACATATTC",
+     "alt": "A",
+     "filter": "PASS",
+     "p_somatic": 0.59627
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242555877,
+     "id": "11430849:0:DEL:TTTTTTTTTTTTTTTT>@11430850+11430851+11430852+11430853+11430854+11430855+11430856+11430857+11430858+11430859+11430860+11430861+11430862+11430863",
+     "ref": "CTTTTTTTTTTTTTTTT",
+     "alt": "C",
+     "filter": "LowQual",
+     "p_somatic": 0.02386
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242569212,
+     "id": "11431371:194:DEL:T>",
+     "ref": "CT",
+     "alt": "C",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.07257
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242622264,
+     "id": "11433367:134:INS:>TGTG",
+     "ref": "A",
+     "alt": "ATGTG",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.01044
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242625235,
+     "id": "11433492:84:DEL:T>",
+     "ref": "CT",
+     "alt": "C",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.05661
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242647096,
+     "id": "11434348:70:INS:>T",
+     "ref": "C",
+     "alt": "CT",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.01358
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242649799,
+     "id": "11434452:0:DEL:CA>@11434458",
+     "ref": "CCA",
+     "alt": "C",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.01469
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242684282,
+     "id": "11436160:0:INS:>ATAT",
+     "ref": "A",
+     "alt": "AATAT",
+     "filter": "LowQual",
+     "p_somatic": 0.02088
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242684319,
+     "id": "11436201:0:INS:>ATACATATC",
+     "ref": "T",
+     "alt": "TATACATATC",
+     "filter": "LowQual",
+     "p_somatic": 0.01775
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242684331,
+     "id": "11436251:0:INS:>AC",
+     "ref": "T",
+     "alt": "TAC",
+     "filter": "LowQual",
+     "p_somatic": 0.0118
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242684358,
+     "id": "11436270:0:INS:>ATC",
+     "ref": "T",
+     "alt": "TATC",
+     "filter": "LowQual",
+     "p_somatic": 0.01012
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242688791,
+     "id": "11436498:31:DEL:ATATAT>@11436504+11436505",
+     "ref": "CATATAT",
+     "alt": "C",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.01457
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242709492,
+     "id": "11437642:29:INS:>AC",
+     "ref": "T",
+     "alt": "TAC",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.01748
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242721887,
+     "id": "11438262:0:INS:>CA",
+     "ref": "G",
+     "alt": "GCA",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.01655
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242756021,
+     "id": "11439870:0:DEL:TATATATATATATA>@11439871+11439878+11439879+11439880",
+     "ref": "GTATATATATATATA",
+     "alt": "G",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.01117
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242760124,
+     "id": "11440035:35:DEL:A>",
+     "ref": "GA",
+     "alt": "G",
+     "filter": "LowQual",
+     "p_somatic": 0.24377
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242807925,
+     "id": "11442217:11:INS:>AAAA",
+     "ref": "T",
+     "alt": "TAAAA",
+     "filter": "LowQual",
+     "p_somatic": 0.14958
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242860505,
+     "id": "11444545:0:DEL:TATATA>@11444546",
+     "ref": "CTATATA",
+     "alt": "C",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.01007
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242889888,
+     "id": "11445973:62:INS:>A",
+     "ref": "C",
+     "alt": "CA",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.01464
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242922838,
+     "id": "11447841:136:INS:>AC",
+     "ref": "A",
+     "alt": "AAC",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.03031
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242938015,
+     "id": "11448803:0:INS:>T",
+     "ref": "C",
+     "alt": "CT",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.04763
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242946311,
+     "id": "11449261:0:DEL:C>",
+     "ref": "AC",
+     "alt": "A",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.05347
+    },
+    {
+     "chrom": "chr1",
+     "pos": 242988029,
+     "id": "11452588:0:DEL:TTAG>@11452589",
+     "ref": "TTTAG",
+     "alt": "T",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.01401
+    },
+    {
+     "chrom": "chr1",
+     "pos": 243000808,
+     "id": "11453318:0:INS:>TG",
+     "ref": "T",
+     "alt": "TTG",
+     "filter": "LowQual;PanelOfNormals",
+     "p_somatic": 0.01231
+    }
+   ],
+   "filters": {
+    "LowQual": 7,
+    "LowQual;PanelOfNormals": 16,
+    "PASS": 2
+   }
+  }
+ }
+}
