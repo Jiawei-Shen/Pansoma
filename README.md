@@ -87,7 +87,7 @@ python example/check_example.py OUT example/expected       # prints "OK: matches
 ```
 
 The tensors must match exactly (the pipeline is integer-exact); the model's probabilities are compared within a
-tolerance that covers CPU / GPU differences. With 4 threads on CPU the example takes 5 to 10 min, one of them to
+tolerance that covers CPU / GPU differences. With 4 threads on CPU the example takes 5 to 15 min, depending on the CPU (most of it is the SNV model), one of them to
 compile the decoder (peak memory about 7 GB). It is a test of the installation on a 0.5 Mb window, not a benchmark.
 
 The expected output is `OUT/calls/vcf/HG008T_Illumina.tensors.{SNV,INDEL}.pon.vcf.gz` with 1,153 SNV and 55 INDEL
